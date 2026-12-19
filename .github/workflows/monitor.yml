@@ -29,6 +29,9 @@ jobs:
             if git cat-file -e FETCH_HEAD:history.json 2>/dev/null; then
               git show FETCH_HEAD:history.json > history.json
             fi
+            if git cat-file -e FETCH_HEAD:statistics.json 2>/dev/null; then
+              git show FETCH_HEAD:statistics.json > statistics.json
+            fi
           else
             test "$?" = 2
           fi
@@ -49,6 +52,7 @@ jobs:
           if [ "$SCAN_STATUS" != success ]; then cp previous.json monitor-v1.json; fi
           blob=$(git hash-object -w monitor-v1.json)
           archive=$(git hash-object -w history.json)
-          tree=$(printf '100644 blob %s\thistory.json\n100644 blob %s\tmonitor-v1.json\n' "$archive" "$blob" | git mktree)
+          stats=$(git hash-object -w statistics.json)
+          tree=$(printf '100644 blob %s\thistory.json\n100644 blob %s\tmonitor-v1.json\n100644 blob %s\tstatistics.json\n' "$archive" "$blob" "$stats" | git mktree)
           head=$(git commit-tree "$tree" -m 'Latest Volna checks')
           git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push --force origin "$head:refs/heads/results"

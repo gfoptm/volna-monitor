@@ -14,7 +14,8 @@ import Foundation
       masked[i].urls = channels[i].urls.map(MonitorSnapshot.fingerprint)
     }
     var health = previous?.health ?? Availability()
-    health.reconcile(previous?.channels ?? [], masked, force: false)
+    let event = ProcessInfo.processInfo.environment["GITHUB_EVENT_NAME"]
+    health.reconcile(previous?.channels ?? [], masked, force: event == "push" || event == "workflow_dispatch")
     var state = MonitorSnapshot(channels: channels, health: health,
       catalogTime: MonitorSnapshot.now, checks: previous?.checks ?? 0)
     // Bound each run and prioritize previously untested or overdue feeds.
