@@ -1,0 +1,211 @@
+{
+  "ChannelOne.ru|Preview": {
+    "id": "ChannelOne.ru|Preview",
+    "name": "Первый канал · превью",
+    "country": "RU",
+    "genre": "general",
+    "urls": [
+      "https://cdn.ntv.ru/vitrina18/index.m3u8"
+    ]
+  },
+  "Match.ru|Preview": {
+    "id": "Match.ru|Preview",
+    "name": "Матч ТВ · превью",
+    "country": "RU",
+    "genre": "sports",
+    "urls": [
+      "https://cdn.ntv.ru/vitrina4/index.m3u8"
+    ]
+  },
+  "Channel5.ru|Preview": {
+    "id": "Channel5.ru|Preview",
+    "name": "Пятый канал · превью",
+    "country": "RU",
+    "genre": "general",
+    "urls": [
+      "https://cdn.ntv.ru/vitrina8/index.m3u8"
+    ]
+  },
+  "OTR.ru|Preview": {
+    "id": "OTR.ru|Preview",
+    "name": "ОТР · превью",
+    "country": "RU",
+    "genre": "general",
+    "urls": [
+      "https://cdn.ntv.ru/vitrina19/index.m3u8"
+    ]
+  },
+  "RENTV.ru|Preview": {
+    "id": "RENTV.ru|Preview",
+    "name": "РЕН ТВ · превью",
+    "country": "RU",
+    "genre": "general",
+    "urls": [
+      "https://cdn.ntv.ru/vitrina9/index.m3u8"
+    ]
+  },
+  "STS.ru|Preview": {
+    "id": "STS.ru|Preview",
+    "name": "СТС · превью",
+    "country": "RU",
+    "genre": "entertainment",
+    "urls": [
+      "https://cdn.ntv.ru/vitrina14/index.m3u8"
+    ]
+  },
+  "Domashniy.ru|Preview": {
+    "id": "Domashniy.ru|Preview",
+    "name": "Домашний · превью",
+    "country": "RU",
+    "genre": "entertainment",
+    "urls": [
+      "https://cdn.ntv.ru/vitrina1/index.m3u8"
+    ]
+  },
+  "TV3.ru|Preview": {
+    "id": "TV3.ru|Preview",
+    "name": "ТВ-3 · превью",
+    "country": "RU",
+    "genre": "entertainment",
+    "urls": [
+      "https://cdn.ntv.ru/vitrina16/index.m3u8"
+    ]
+  },
+  "Friday.ru|Preview": {
+    "id": "Friday.ru|Preview",
+    "name": "Пятница! · превью",
+    "country": "RU",
+    "genre": "entertainment",
+    "urls": [
+      "https://cdn.ntv.ru/vitrina7/index.m3u8"
+    ]
+  },
+  "Mir.ru|SD": {
+    "id": "Mir.ru|SD",
+    "name": "МИР",
+    "country": "RU",
+    "genre": "general",
+    "urls": [
+      "https://tvcdn01.oktv.kz/tv/mir/index.m3u8",
+      "https://cdn.ntv.ru/vitrina3/index.m3u8"
+    ]
+  },
+  "StarCinema.ru|SD": {
+    "id": "StarCinema.ru|SD",
+    "name": "Star Cinema",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8"
+    ]
+  },
+  "FilmUADrama.ua|SD": {
+    "id": "FilmUADrama.ua|SD",
+    "name": "FILM.UA Drama",
+    "country": "UA",
+    "genre": "series",
+    "urls": [
+      "https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8"
+    ]
+  },
+  "RAZ3International.ua|SD": {
+    "id": "RAZ3International.ua|SD",
+    "name": "RAZ 3 International",
+    "country": "UA",
+    "genre": "comedy",
+    "urls": [
+      "https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8"
+    ]
+  },
+  "Channel8.ru|SD": {
+    "id": "Channel8.ru|SD",
+    "name": "8 канал",
+    "country": "RU",
+    "genre": "entertainment",
+    "urls": [
+      "https://v4.proofix.ru/8tv-russia/index.m3u8"
+    ]
+  },
+  "Channel8International.ru|SD": {
+    "id": "Channel8International.ru|SD",
+    "name": "8 канал International",
+    "country": "RU",
+    "genre": "entertainment",
+    "urls": [
+      "https://v4.proofix.ru/8tv-europe/index.m3u8"
+    ]
+  },
+  "KaleidoscopeTV.ru|SD": {
+    "id": "KaleidoscopeTV.ru|SD",
+    "name": "Калейдоскоп ТВ",
+    "country": "RU",
+    "genre": "general",
+    "urls": [
+      "https://cdn-01.bonus-tv.ru/Kaleidoskop_edge/playlist.m3u8"
+    ]
+  },
+  "TVMChannel.ru|SD": {
+    "id": "TVMChannel.ru|SD",
+    "name": "TVM Channel",
+    "country": "RU",
+    "genre": "entertainment",
+    "urls": [
+      "https://cdn-01.bonus-tv.ru/tvm_edge/playlist.m3u8"
+    ]
+  },
+  "TeleDom.ru|SD": {
+    "id": "TeleDom.ru|SD",
+    "name": "ТелеДом",
+    "country": "RU",
+    "genre": "general",
+    "urls": [
+      "https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8"
+    ]
+  },
+  "KulinarTV.ru|SD": {
+    "id": "KulinarTV.ru|SD",
+    "name": "Кулинар ТВ",
+    "country": "RU",
+    "genre": "cooking",
+    "urls": [
+      "https://api.alpaca.t62a.com/hls/9110/stream0.m3u8"
+    ]
+  },
+  "OtkritiymirZdorove.ru|SD": {
+    "id": "OtkritiymirZdorove.ru|SD",
+    "name": "Открытый мир. Здоровье",
+    "country": "RU",
+    "genre": "lifestyle",
+    "urls": [
+      "https://v4.proofix.ru/0mir/index.m3u8"
+    ]
+  },
+  "CurrentTimeTV.cz|SD": {
+    "id": "CurrentTimeTV.cz|SD",
+    "name": "Настоящее Время",
+    "country": "CZ",
+    "genre": "news",
+    "urls": [
+      "https://dash3.antik.sk/live/test_current_time_atktv/playlist.m3u8"
+    ]
+  },
+  "FREEDOM.ua|SD": {
+    "id": "FREEDOM.ua|SD",
+    "name": "FREEДOM",
+    "country": "UA",
+    "genre": "news",
+    "urls": [
+      "https://dash2.antik.sk/live/test_uatv/playlist.m3u8",
+      "https://dash4.antik.sk/live/test_uatv/playlist.m3u8"
+    ]
+  },
+  "Dacha.ua|SD": {
+    "id": "Dacha.ua|SD",
+    "name": "Дача",
+    "country": "UA",
+    "genre": "lifestyle",
+    "urls": [
+      "https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8"
+    ]
+  }
+}

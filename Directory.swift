@@ -18,6 +18,9 @@ struct Channel: Codable, Identifiable, Hashable {
   var hasProvider: Bool { station == "SolovyovLive.ru" || station == "VitalDrive.ru" }
   var regional: Bool { id.contains("|Region-") }
   var russian: Bool { regional || Directory.metadata[station]?.russian?.contains(id) == true }
+  var showsFilms: Bool {
+    group == 5 || ["STS.ru", "TV3.ru", "Domashniy.ru", "Channel5.ru", "RENTV.ru"].contains(station)
+  }
   var guideID: Int? { regional || id.contains("|Plus") ? nil : Directory.metadata[station]?.epg }
   var logo: URL? { Directory.metadata[station]?.logo.flatMap(URL.init(string:)) }
   var region: String {
@@ -76,6 +79,11 @@ enum Directory {
     data.sorted { ($0.rank, $0.name.lowercased()) < ($1.rank, $1.name.lowercased()) }
   }
   static func local() -> [Channel] { attached(baseCatalog(), learned) }
+  static func includingExtras(_ channels: [Channel]) -> [Channel] {
+    let extras: [String: Channel] = resource("extra")
+    let present = Set(channels.map(\.id))
+    return sorted(channels + extras.values.filter { !present.contains($0.id) })
+  }
   static func baseCatalog() -> [Channel] {
     for file in [cache, Bundle.main.url(forResource: "catalog", withExtension: "json")].compactMap({
       $0
@@ -83,7 +91,7 @@ enum Directory {
       if let data = try? Data(contentsOf: file),
         let list = try? JSONDecoder().decode([Channel].self, from: data), list.count >= 50
       {
-        return sorted(list)
+        return includingExtras(list)
       }
     }
     return []
@@ -269,7 +277,7 @@ enum Directory {
     let directory = try await stations
     let data = try await enrich(collect(directory, streams), from: extras, stations: directory)
     guard data.count >= 50 else { throw URLError(.cannotParseResponse) }
-    return addReserves(data, from: resource("reserves"))
+    return addReserves(includingExtras(data), from: resource("reserves"))
   }
 
   static func update() async throws -> [Channel] {
