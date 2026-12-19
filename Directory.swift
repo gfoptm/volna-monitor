@@ -15,7 +15,7 @@ struct Channel: Codable, Identifiable, Hashable {
   var urls: [String]
   var station: String { String(id.prefix(while: { $0 != "|" })) }
   var isTNT: Bool { id == "TNT.ru|Live" }
-  var hasProvider: Bool { station == "SolovyovLive.ru" || station == "VitalDrive.ru" }
+  var hasProvider: Bool { station == "SolovyovLive.ru" || station == "VitalDrive.ru" || id == "ChannelOne.ru|Preview" || id == "OTR.ru|Preview" }
   var regional: Bool { id.contains("|Region-") }
   var russian: Bool { regional || Directory.metadata[station]?.russian?.contains(id) == true }
   var showsFilms: Bool {
@@ -73,7 +73,7 @@ enum Directory {
   }
   static var cache: URL {
     FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0].appendingPathComponent(
-      "catalog-v7.json")
+      "catalog-v8.json")
   }
   static func sorted(_ data: [Channel]) -> [Channel] {
     data.sorted { ($0.rank, $0.name.lowercased()) < ($1.rank, $1.name.lowercased()) }
@@ -342,7 +342,38 @@ enum Listings {
     return saved
   }
   // Ask the broadcaster for the current manifest. Never persist session URLs.
+  // Resolve temporary playback URLs on this device only, immediately before playing.
+  static let liveIDs = [
+    "ChannelOne.ru": "c58f502c7bb34a8fcdd976b221fca292",
+    "OTR.ru": "faa934385b83f9e8a92f5484defae5fa",
+  ]
+  static func liveHLS(_ data: Data, id: String) -> String? {
+    guard let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+      json["detail"] == nil || json["detail"] is NSNull,
+      (json["acl_access"] as? [String:Any])?["allowed"] as? Bool == true,
+      json["has_video"] as? Bool == true,
+      let streams = json["live_streams"] as? [String:Any],
+      let hls = streams["hls"] as? [[String:Any]] else { return nil }
+    for stream in hls {
+      guard stream["is_audio"] as? Bool == true, stream["is_video"] as? Bool == true,
+        let raw = stream["url"] as? String, let u = URL(string: raw),
+        u.scheme == "https", u.host == "bl.rutube.ru", u.user == nil, u.password == nil,
+        u.port == nil, u.fragment == nil, u.path == "/livestream/\(id)/index.m3u8"
+      else { continue }
+      return raw
+    }
+    return nil
+  }
   static func providerSource(_ station: String) async -> String? {
+    if let id = liveIDs[station] {
+      do {
+        let endpoint = URL(string: "https://rutube.ru/api/play/options/\(id)/?format=json")!
+        let (raw, response) = try await HLSCheck.session.data(for: URLRequest(
+          url: endpoint, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 6))
+        guard (response as? HTTPURLResponse)?.statusCode == 200 else { return nil }
+        return liveHLS(raw, id: id)
+      } catch { return nil }
+    }
     let smotrim = station == "SolovyovLive.ru"
     guard smotrim || station == "VitalDrive.ru" else { return nil }
     let endpoint =

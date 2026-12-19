@@ -1,7 +1,7 @@
 {
   "ChannelOne.ru|Preview": {
     "id": "ChannelOne.ru|Preview",
-    "name": "Первый канал · превью",
+    "name": "Первый канал HD",
     "country": "RU",
     "genre": "general",
     "urls": [
@@ -28,7 +28,7 @@
   },
   "OTR.ru|Preview": {
     "id": "OTR.ru|Preview",
-    "name": "ОТР · превью",
+    "name": "ОТР HD",
     "country": "RU",
     "genre": "general",
     "urls": [
@@ -206,6 +206,25 @@
     "genre": "lifestyle",
     "urls": [
       "https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8"
+    ]
+  },
+  "STS.ru|Region-Siberia": {
+    "id": "STS.ru|Region-Siberia",
+    "name": "СТС · другой эфир 576p",
+    "country": "RU",
+    "genre": "entertainment",
+    "urls": [
+      "https://tshift-1.telecoma.tv/sts/index.m3u8",
+      "https://streaming.televizor-24-tochka.ru/live/296.m3u8"
+    ]
+  },
+  "Friday.ru|Region-Tuva": {
+    "id": "Friday.ru|Region-Tuva",
+    "name": "Пятница! · Тыва 576p",
+    "country": "RU",
+    "genre": "entertainment",
+    "urls": [
+      "https://vod.tuva.ru/friday/index.m3u8"
     ]
   }
 }
