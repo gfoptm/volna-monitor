@@ -70,7 +70,7 @@ enum Directory {
   }
   static var cache: URL {
     FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0].appendingPathComponent(
-      "catalog-v6.json")
+      "catalog-v7.json")
   }
   static func sorted(_ data: [Channel]) -> [Channel] {
     data.sorted { ($0.rank, $0.name.lowercased()) < ($1.rank, $1.name.lowercased()) }
@@ -209,6 +209,21 @@ enum Directory {
     return output
   }
 
+  // This file is bundled with the application. Never accept a URL from a health report.
+  static func addReserves(_ channels: [Channel], from sources: [String: [String]]) -> [Channel] {
+    channels.map { channel in
+      var copy = channel
+      for raw in sources[channel.id] ?? [] {
+        guard !copy.urls.contains(raw), let url = URL(string: raw),
+          url.scheme == "https", url.host != nil, url.user == nil, url.password == nil,
+          url.port == nil, url.query == nil, url.fragment == nil,
+          url.path.lowercased().hasSuffix(".m3u8")
+        else { continue }
+        copy.urls.append(raw)
+      }
+      return copy
+    }
+  }
   static func download() async throws -> [Channel] {
     async let stations: [Station] = fetch("channels")
     async let streams: [Stream] = fetch("streams")
@@ -216,7 +231,7 @@ enum Directory {
     let directory = try await stations
     let data = try await enrich(collect(directory, streams), from: extras, stations: directory)
     guard data.count >= 50 else { throw URLError(.cannotParseResponse) }
-    return data
+    return addReserves(data, from: resource("reserves"))
   }
 
   static func update() async throws -> [Channel] {

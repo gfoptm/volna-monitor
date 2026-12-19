@@ -1,0 +1,284 @@
+{
+  "3ABNRussia.ru|SD": [
+    "https://3abn.bozztv.com/3abn2/Rus_live/smil:Rus_live.smil/playlist.m3u8"
+  ],
+  "AlawlaTV.iq|SD": [
+    "https://63b03f7689049.streamlock.net/live/1tv/playlist.m3u8"
+  ],
+  "AreWeThereYet.us|SD": [
+    "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-arewethereyet-lgus/playlist.m3u8"
+  ],
+  "AsharqNews.sa|SD": [
+    "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-asharq/10ae30c64e21402c8116a7fb1e5aa789/index.m3u8",
+    "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8"
+  ],
+  "AtHomewithFamilyHandyman.us|SD": [
+    "https://linear-458.frequency.stream/dist/xumo/458/hls/master/playlist.m3u8"
+  ],
+  "BloombergOriginals.us|US": [
+    "https://dai.google.com/linear/hls/event/jKwfd4apQcuxQtyRI9Q6-Q/master.m3u8",
+    "https://2fa38f3b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQmxvb21iZXJnT3JpZ2luYWxzLTFfSExT/playlist.m3u8"
+  ],
+  "BloombergTV.us|Plus": [
+    "https://66e4bbba.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnVFZQbHVzX0hMUw/playlist.m3u8",
+    "https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8"
+  ],
+  "BloombergTV.us|US": [
+    "https://mumbai-edge.smartplaytv.in/Bloomberg/index.m3u8"
+  ],
+  "Buzzr.us|SD": [
+    "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00145-fremantlemedian-buzzr-lgus/playlist.m3u8"
+  ],
+  "CGTN.cn|SD": [
+    "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8",
+    "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
+    "https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8"
+  ],
+  "CGTNDocumentary.cn|SD": [
+    "https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8",
+    "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
+    "https://h5cul1yar48um3t.wcetv.com/hls/cgtnd.m3u8"
+  ],
+  "CMBTelevision.co|SD": [
+    "https://hls-m9hrfayq-livepush.akamaized.net/live_cdn/nsxlDfnVmUyEy/eme2QCj5oX02cY/index.m3u8"
+  ],
+  "CameraSmileTV.us|SD": [
+    "https://bozztv.com/gusa/gusa-camerasmile/index.m3u8"
+  ],
+  "Carousel.ru|SD": [
+    "https://stream.smotrim.ru/hls/karusel/playlist_3.m3u8",
+    "https://stream.smotrim.ru/hls3/karusel/playlist_3.m3u8",
+    "https://streaming.televizor-24-tochka.ru/live/232.m3u8"
+  ],
+  "ClassicCinema.us|SD": [
+    "https://bozztv.com/gusa/gusa-classiccinema/index.m3u8"
+  ],
+  "CourtTV.us|SD": [
+    "https://wurlewscripps.global.transmit.live/hls/6913ad861e71ac7d1225dd7c/v1/scripps_courttv_2/vizio_us/latest/main/hls/playlist.m3u8"
+  ],
+  "DarkMatterTV.us|SD": [
+    "https://wurltricoast.global.transmit.live/hls/67f032bce3ed1615e41629bf/playlist.m3u8"
+  ],
+  "DivyaDarshanTV.np|HD": [
+    "https://live.divyadarshantv.com/hls/stream.m3u8"
+  ],
+  "DontTellTheBride.uk|SD": [
+    "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-dttb-tcl/playlist.m3u8"
+  ],
+  "ElToroTV.es|SD": [
+    "https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8",
+    "https://edge-nodo-003.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8"
+  ],
+  "EuronewsRussian.fr|SD": [
+    "https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8"
+  ],
+  "FoxSoul.us|SD": [
+    "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-foxsoul-lgus/playlist.m3u8"
+  ],
+  "FoxWeather.us|SD": [
+    "https://amg01542-foxweatherllc-weather-vizious-exojt.amagi.tv/playlist/amg01542-foxweatherllc-weather-vizious/playlist.m3u8",
+    "https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-origin/out/v1/live.m3u8"
+  ],
+  "GoldTV.it|SD": [
+    "https://5f11919dca3bd.streamlock.net/goldtv/goldtv/playlist.m3u8"
+  ],
+  "GuadalupeMedia.bz|SD": [
+    "https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8"
+  ],
+  "HareKrsnaTV.in|SD": [
+    "https://mumt05.tangotv.in/87NeALx2HAREKRSNA/index.m3u8",
+    "https://de3osy3rc63bo.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hktv/HKTV/HKWebApp/playlist.m3u8",
+    "https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hktv/HKTV/HKWebApp/playlist.m3u8",
+    "https://airtelapp.shemaroo.com/harekrsnatv/smil:harekrsnatvadp.smil/playlist.m3u8"
+  ],
+  "HollyWire.us|SD": [
+    "https://bozztv.com/hwotta/playlist/playlist.m3u8"
+  ],
+  "IBC24.in|SD": [
+    "https://mumt05.tangotv.in/87NeALx2IBC24/index.m3u8",
+    "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0bfbd0b9de7f4407949202296560c0fe/index.m3u8"
+  ],
+  "JewishLifeTelevision.us|SD": [
+    "https://jlt-jltv-xumo.otteravision.com/jlt/jltv/jltv.m3u8",
+    "https://jlt-jltv-stirr.otteravision.com/jlt/jltv/jltv.m3u8",
+    "https://jlt-jltv-strimm.otteravision.com/jlt/jltv/jltv.m3u8"
+  ],
+  "KongressTV.ru|SD": [
+    "https://live-3.otcnet.ru/congresstv/index.m3u8"
+  ],
+  "MMATVcom.ru|SD": [
+    "https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8"
+  ],
+  "MadeInHollywood.us|SD": [
+    "https://connection3-ent-us.tcl.wurl.tv/playlist.m3u8"
+  ],
+  "MaverickBlackCinema.us|SD": [
+    "https://wurlmaverickentertainment.global.transmit.live/hls/699df6f877454f2624d7653d/playlist.m3u8",
+    "https://maverick-maverick-black-cinema-2-us.lg.wurl.tv/playlist.m3u8",
+    "https://maverick-maverick-black-cinema-2-us.tcl.wurl.tv/playlist.m3u8"
+  ],
+  "MoskvaDoveriye.ru|SD": [
+    "https://stream.smotrim.ru/hls/doverie/playlist_3.m3u8",
+    "https://stream.smotrim.ru/hls3/doverie/playlist_3.m3u8"
+  ],
+  "NHKWorldJapan.jp|SD": [
+    "https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8",
+    "https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8"
+  ],
+  "NTDTV.us|West": [
+    "https://ntd02.akamaized.net/HD-LA/index.m3u8"
+  ],
+  "NamdhariTV.in|SD": [
+    "https://samitaorigin.tangotv.in/NAMDHARICHANNEL/SAMITAORIGIN/index.m3u8"
+  ],
+  "OnPatrolLive.us|HD": [
+    "https://linear-1287.frequency.stream/mt/vizio/1287/hls/master/playlist.m3u8"
+  ],
+  "PragNews.in|SD": [
+    "https://d1msejlow1t3l4.cloudfront.net/fta/pragnews/playlist.m3u8",
+    "https://streams.tangotv.in/PRAGNEWS/ORIGIN/index.m3u8"
+  ],
+  "PrarthanaLife.in|SD": [
+    "https://cdn.pishow.tv/ott/live/1500/master.m3u8"
+  ],
+  "Prodvizhenie.ru|SD": [
+    "https://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8"
+  ],
+  "ReelzFamousInfamous.us|HD": [
+    "https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8",
+    "https://linear-190.frequency.stream/dist/xumo/190/hls/master/playlist.m3u8"
+  ],
+  "RudawTV.iq|SD": [
+    "https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8"
+  ],
+  "RussiaK.ru|HD": [
+    "https://stream.smotrim.ru/hls3/russia_k/playlist_5.m3u8",
+    "https://stream.smotrim.ru/hls/russia_k/playlist_5.m3u8"
+  ],
+  "SNLVault.us|SD": [
+    "https://xumo-xumoent-vc-103-d3uqt.fast.nbcuni.com/live/master.m3u8"
+  ],
+  "SafariTV.in|SD": [
+    "https://j78dp346yq5r-hls-live.5centscdn.com/safari/live.stream/playlist.m3u8"
+  ],
+  "SanktPeterburg.ru|HD": [
+    "https://stream.smotrim.ru/hls3/ext_spbtv/playlist_5.m3u8",
+    "https://stream.smotrim.ru/hls/ext_spbtv/playlist_5.m3u8"
+  ],
+  "SmileTV.ru|SD": [
+    "https://stream8.cinerama.uz/1425/tracks-v1a1/mono.m3u8"
+  ],
+  "Smotrim100Gorkogo.ru|SD": [
+    "https://stream.smotrim.ru/hls3/fasttv07/playlist_3.m3u8",
+    "https://stream.smotrim.ru/hls/fasttv07/playlist_3.m3u8"
+  ],
+  "Smotrim100Serial.ru|SD": [
+    "https://stream.smotrim.ru/hls2/fasttv10/playlist_1.m3u8",
+    "https://stream.smotrim.ru/hls/fasttv10/playlist_1.m3u8"
+  ],
+  "Smotrim100Talkshow.ru|SD": [
+    "https://stream.smotrim.ru/hls/fasttv09/playlist_3.m3u8",
+    "https://stream.smotrim.ru/hls3/fasttv09/playlist_3.m3u8"
+  ],
+  "Smotrim100k1.ru|SD": [
+    "https://stream.smotrim.ru/hls3/fasttv08/playlist_2.m3u8",
+    "https://stream.smotrim.ru/hls/fasttv08/playlist_2.m3u8"
+  ],
+  "TNVPlanet.ru|SD": [
+    "https://stream8.cinerama.uz/1062/tracks-v1a1/mono.m3u8"
+  ],
+  "TVBRICSRussian.ru|SD": [
+    "https://brics.bonus-tv.ru/cdn/brics/russian/playlist.m3u8"
+  ],
+  "TVCentr.ru|SD": [
+    "https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8",
+    "https://cdn.telecloud.tv/CH4603/index.m3u8",
+    "https://stream8.cinerama.uz/1025/tracks-v1a1/mono.m3u8"
+  ],
+  "TVSCipherNetwork.us|SD": [
+    "https://bozztv.com/gusa/gusa-tvsmystery/index.m3u8"
+  ],
+  "TVSClassicMovies.us|SD": [
+    "https://bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8"
+  ],
+  "TVSComedyNetwork.us|SD": [
+    "https://bozztv.com/gusa/gusa-tvscomedy/index.m3u8"
+  ],
+  "TVSDriveInMovie.us|SD": [
+    "https://bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8"
+  ],
+  "TVSFamilyChannel.us|SD": [
+    "https://bozztv.com/gusa/gusa-TVSFamilyChannel/index.m3u8"
+  ],
+  "TVSFlashbackNetwork.us|SD": [
+    "https://bozztv.com/gusa/gusa-TVSFlashback/index.m3u8"
+  ],
+  "TVSHiTops.us|SD": [
+    "https://bozztv.com/gusa/gusa-hitops/index.m3u8"
+  ],
+  "TVSHollywoodHistory.us|SD": [
+    "https://bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8"
+  ],
+  "TVSMainstreet.us|SD": [
+    "https://bozztv.com/gusa/gusa-tvsmainst/index.m3u8"
+  ],
+  "TVSNostalgia.us|SD": [
+    "https://bozztv.com/gusa/gusa-nostalgia/index.m3u8"
+  ],
+  "TVSNostalgiaMovies.us|SD": [
+    "https://bozztv.com/gusa/gusa-tvsNostalgiaMovies/index.m3u8"
+  ],
+  "TVSPetParadeNetwork.us|SD": [
+    "https://bozztv.com/gusa/gusa-petparadenetwork/index.m3u8"
+  ],
+  "TVSPinballNetwork.us|SD": [
+    "https://bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8"
+  ],
+  "TVSQuizShowNetwork.us|SD": [
+    "https://bozztv.com/gusa/gusa-tvsgameshow/index.m3u8"
+  ],
+  "TVSTalkNetwork.us|SD": [
+    "https://bozztv.com/gusa/gusa-TVStalk/index.m3u8"
+  ],
+  "TVSTallyHo.us|SD": [
+    "https://bozztv.com/gusa/gusa-tvstallyho/index.m3u8"
+  ],
+  "TVSTavern.us|SD": [
+    "https://bozztv.com/gusa/gusa-tavern/index.m3u8"
+  ],
+  "TVSVintageNetwork.us|SD": [
+    "https://bozztv.com/gusa/gusa-tvsvintage/index.m3u8"
+  ],
+  "TVSWesternMovie.us|SD": [
+    "https://bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8"
+  ],
+  "TheMovieClub.in|HD": [
+    "https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8"
+  ],
+  "TinTV.us|SD": [
+    "https://bozztv.com/1gbw5/tintv/tintv/playlist.m3u8"
+  ],
+  "TopGear.uk|SD": [
+    "https://amg00793-bbcstudios-amg00793c4-lg-us-2527.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbctopgear8min-lgus/playlist.m3u8"
+  ],
+  "Trivu.pe|SD": [
+    "https://live-evg11.tv360.bitel.com.pe/bitel/trivutv/playlist.m3u8"
+  ],
+  "VestiFM.ru|HD": [
+    "https://stream.smotrim.ru/hls/vesti_fm/playlist_4.m3u8",
+    "https://stream.smotrim.ru/hls3/vesti_fm/playlist_4.m3u8"
+  ],
+  "WeatherNation.us|SD": [
+    "https://aka-live1050.delivery.roku.com/90ba101a-eef0-4c48-b464-b5ef935b5dcb/t2-origin/out/v1/live.m3u8",
+    "https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8",
+    "https://a-cdn.klowdtv.com/live3/weathernation_720p/playlist.m3u8",
+    "https://dada973c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fV2VhdGhlck5hdGlvblRWX0hMUw/playlist.m3u8"
+  ],
+  "YTATV.us|SD": [
+    "https://yta.unitedteleports.tv/hls/YTA.m3u8"
+  ],
+  "Zvezda.ru|HD": [
+    "https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8",
+    "https://streaming.televizor-24-tochka.ru/live/748.m3u8"
+  ]
+}
