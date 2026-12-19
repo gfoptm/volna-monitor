@@ -14,7 +14,7 @@ jobs:
   probe:
     if: github.event.repository.private == false && github.ref == 'refs/heads/main'
     runs-on: macos-15
-    timeout-minutes: 25
+    timeout-minutes: 28
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,7 +39,11 @@ jobs:
         id: scan
         run: |
           swiftc Directory.swift Health.swift Monitor.swift Scan.swift -o scan
-          ./scan
+          if ! ./scan; then
+            echo "::warning::Retrying interrupted channel scan"
+            sleep 10
+            ./scan
+          fi
           python3 - <<'PY'
           import subprocess
           try:

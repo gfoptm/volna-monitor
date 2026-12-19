@@ -46,7 +46,11 @@ import Foundation
         scores.merge(probe.scores) { _, new in new }
         failures = index == nil ? failures + 1 : 0
         if failures >= 12 {
-          guard await HLSCheck.online() else { throw URLError(.notConnectedToInternet) }
+          // A transient outage of the reference endpoint must not abort a whole scan.
+          if !(await HLSCheck.online()) {
+            try await Task.sleep(nanoseconds: 3_000_000_000)
+            guard await HLSCheck.online() else { throw URLError(.notConnectedToInternet) }
+          }
           failures = 0
         }
         state.health.mark(id, working: index, at: MonitorSnapshot.now)
