@@ -21,23 +21,34 @@ jobs:
           persist-credentials: false
       - name: Restore last complete report
         run: |
+          set -eo pipefail
           if git ls-remote --exit-code origin refs/heads/results; then
             git fetch --depth=1 origin refs/heads/results
             git show FETCH_HEAD:monitor-v1.json > monitor-v1.json
+            cp monitor-v1.json previous.json
+            if git cat-file -e FETCH_HEAD:history.json 2>/dev/null; then
+              git show FETCH_HEAD:history.json > history.json
+            fi
           else
             test "$?" = 2
           fi
       - name: Discover and probe
+        id: scan
         run: |
           swiftc Directory.swift Health.swift Monitor.swift Scan.swift -o scan
           ./scan
       - name: Replace results branch atomically
+        if: always() && (steps.scan.outcome == 'success' || steps.scan.outcome == 'failure')
         env:
+          SCAN_STATUS: ${{ steps.scan.outcome }}
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python3 history.py "$SCAN_STATUS"
+          if [ "$SCAN_STATUS" != success ]; then cp previous.json monitor-v1.json; fi
           blob=$(git hash-object -w monitor-v1.json)
-          tree=$(printf '100644 blob %s\tmonitor-v1.json\n' "$blob" | git mktree)
+          archive=$(git hash-object -w history.json)
+          tree=$(printf '100644 blob %s\thistory.json\n100644 blob %s\tmonitor-v1.json\n' "$archive" "$blob" | git mktree)
           head=$(git commit-tree "$tree" -m 'Latest Volna checks')
           git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push --force origin "$head:refs/heads/results"
