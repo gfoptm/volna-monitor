@@ -21,6 +21,9 @@ import Foundation
       channels: channels, health: health,
       catalogTime: MonitorSnapshot.now, checks: previous?.checks ?? 0)
     // Bound each run and prioritize previously untested or overdue feeds.
+    let known = Set(masked.flatMap { $0.urls })
+    let previousScores = (previous?.speeds ?? [:]).filter { known.contains($0.key) }
+    var scores = previousScores
     let start = Date()
     let before = state.checks
     let smoke = ProcessInfo.processInfo.environment["VOLNA_SMOKE"] == "1"
@@ -29,13 +32,15 @@ import Foundation
     // member of each batch. Preserve overdue priority on scheduled runs.
     var pending = (event == "push" || event == "workflow_dispatch" ? due.shuffled() : due)
       .prefix(smoke ? 16 : due.count).makeIterator()
-    try await withThrowingTaskGroup(of: (String, Int?).self) { group in
+    try await withThrowingTaskGroup(of: (String, HLSCheck.Probe).self) { group in
       func submit(_ channel: Channel) {
-        group.addTask { (channel.id, await HLSCheck.working(channel)) }
+        group.addTask { (channel.id, await HLSCheck.probe(channel, previous: previousScores)) }
       }
       var failures = 0
       for _ in 0..<12 { if let channel = pending.next() { submit(channel) } }
-      while let (id, index) = try await group.next() {
+      while let (id, probe) = try await group.next() {
+        let index = probe.best
+        scores.merge(probe.scores) { _, new in new }
         failures = index == nil ? failures + 1 : 0
         if failures >= 12 {
           guard await HLSCheck.online() else { throw URLError(.notConnectedToInternet) }
@@ -51,6 +56,7 @@ import Foundation
     }
     print("Checked \(state.checks-before) of \(due.count) due")
     guard state.checks > 0 else { throw URLError(.cannotLoadFromNetwork) }
+    state.speeds = scores
     state.channels = masked
     try state.store(file)
   }

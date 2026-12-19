@@ -8,6 +8,7 @@ struct MonitorSnapshot: Codable {
   var catalogTime: TimeInterval
   var saved: TimeInterval = 0
   var checks: Int = 0
+  var speeds: [String: SourceQuality]?
 
   static var now: TimeInterval { Date().timeIntervalSince1970 }
   static let filename = "monitor-v1.json"
@@ -109,7 +110,13 @@ struct MonitorSnapshot: Codable {
         state = Self(channels: list, health: health, catalogTime: time, checks: old.checks)
       }
       if now - state.catalogTime >= 3600 || state.catalogTime > now {
-        do { try await state.discover() } catch { try Task.checkCancellation() }
+        do {
+          try await state.discover()
+          Entry(name: "В фоне", value: state.channels.count).save()
+        } catch {
+          try Task.checkCancellation()
+          Entry(name: "В фоне", value: -1).save()
+        }
       }
       try Task.checkCancellation()
       try state.store(localFile)
@@ -181,6 +188,7 @@ extension MonitorSnapshot {
 
   // Never play arbitrary URLs from an external report. Match the locally approved feed list.
   func mergeCloud(_ list: [Channel], into state: inout Availability, at time: TimeInterval) {
+    if let speeds { SourceBook.shared.importCloud(speeds) }
     let urls = Dictionary(channels.map { ($0.id, $0.urls) }, uniquingKeysWith: { a, _ in a })
     for c in list where urls[c.id] == c.urls.map(Self.fingerprint) {
       guard let r = health.records[c.id], let checked = r.checked,

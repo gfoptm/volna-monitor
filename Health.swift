@@ -1,4 +1,35 @@
+import CryptoKit
 import Foundation
+
+struct SourceQuality: Codable {
+  var kbps: Int
+  var latencyMs: Int
+  var reliability: Double
+  var checked: Double
+  var blockedUntil: Double
+
+  static func key(_ address: String) -> String {
+    Data(SHA256.hash(data: Data(address.utf8))).base64EncodedString()
+  }
+  static func sample(_ old: Self?, kbps: Int, ms: Int, at now: Double, stall: Bool = false) -> Self
+  {
+    let fresh = old.flatMap { (0...86400).contains(now - $0.checked) ? $0 : nil }
+    let good = kbps > 0
+    let weight = fresh == nil ? 1.0 : 0.4
+    let rate = Double(fresh?.kbps ?? 0)
+    let latency = Double(fresh?.latencyMs ?? 0)
+    return Self(
+      kbps: good ? Int(rate + weight * (Double(kbps) - rate)) : Int(rate),
+      latencyMs: good ? Int(latency + weight * (Double(ms) - latency)) : Int(latency),
+      reliability: (fresh?.reliability ?? 0.8) * 0.6 + (good ? 0.4 : 0),
+      checked: now, blockedUntil: good ? 0 : now + (stall ? 180 : 60))
+  }
+  func score(at now: Double) -> Double {
+    if !(0...21600).contains(now - checked) { return 0 }
+    if blockedUntil > now { return -100 }
+    return 6 * reliability + min(4, Double(kbps) / 1000) - min(3, Double(latencyMs) / 1500)
+  }
+}
 
 // Fetch only playlists and a short prefix of a recent segment. No decoder or audio session.
 enum HLSCheck {
@@ -15,7 +46,7 @@ enum HLSCheck {
   static func read(_ url: URL, segment: Bool) async throws -> (URL, Data) {
     guard url.scheme == "https", url.user == nil else { throw URLError(.badURL) }
     var request = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData)
-    if segment { request.setValue("bytes=0-2047", forHTTPHeaderField: "Range") }
+    if segment { request.setValue("bytes=0-65535", forHTTPHeaderField: "Range") }
     let (bytes, response) = try await session.bytes(for: request)
     defer { bytes.task.cancel() }
     guard let http = response as? HTTPURLResponse, [200, 206].contains(http.statusCode),
@@ -24,7 +55,7 @@ enum HLSCheck {
     var data = Data()
     for try await byte in bytes {
       data.append(byte)
-      if data.count >= (segment ? 2048 : 131072) { break }
+      if data.count >= (segment ? 65536 : 131072) { break }
     }
     return (base, data)
   }
@@ -39,13 +70,13 @@ enum HLSCheck {
     return true
   }
 
-  static func playlist(_ url: URL, depth: Int = 0) async -> Bool {
+  static func measure(_ url: URL, depth: Int = 0) async -> Int? {
     guard depth < 3, !Task.isCancelled, let (base, raw) = try? await read(url, segment: false)
-    else { return false }
+    else { return nil }
     let lines = String(decoding: raw, as: UTF8.self).split(whereSeparator: { $0.isNewline }).map {
       $0.trimmingCharacters(in: .whitespaces)
     }
-    guard lines.first == "#EXTM3U" else { return false }
+    guard lines.first == "#EXTM3U", !lines.contains("#EXT-X-ENDLIST") else { return nil }
     var variants = [URL]()
     var segments = [URL]()
     var variant = false
@@ -62,25 +93,135 @@ enum HLSCheck {
       segment = false
     }
     for child in variants.prefix(2) {
-      if await playlist(child, depth: depth + 1) { return true }
+      if let rate = await measure(child, depth: depth + 1) { return rate }
     }
     for child in segments.suffix(2) {
-      if Task.isCancelled { return false }
-      if let (_, data) = try? await read(child, segment: true), media(data) { return true }
+      if Task.isCancelled { return nil }
+      let start = ProcessInfo.processInfo.systemUptime
+      if let (_, data) = try? await read(child, segment: true), media(data) {
+        let seconds = max(0.001, ProcessInfo.processInfo.systemUptime - start)
+        return max(1, Int(Double(data.count) * 0.008 / seconds))
+      }
     }
-    return false
+    return nil
+  }
+
+  struct Probe {
+    var best: Int?
+    var scores = [String: SourceQuality]()
+  }
+
+  static func probe(_ c: Channel, previous: [String: SourceQuality]) async -> Probe {
+    var result = Probe()
+    var highest = -Double.infinity
+    for (index, address) in c.urls.enumerated() {
+      guard !Task.isCancelled, let url = URL(string: address) else { continue }
+      let start = ProcessInfo.processInfo.systemUptime
+      let rate = await measure(url)
+      if Task.isCancelled { return Probe() }
+      let now = Date().timeIntervalSince1970
+      let key = SourceQuality.key(address)
+      let ms = Int((ProcessInfo.processInfo.systemUptime - start) * 1000)
+      let quality = SourceQuality.sample(previous[key], kbps: rate ?? 0, ms: ms, at: now)
+      result.scores[key] = quality
+      if rate != nil && quality.score(at: now) > highest {
+        result.best = index
+        highest = quality.score(at: now)
+      }
+    }
+    if result.best == nil && (c.hasProvider || c.isTNT) && !Task.isCancelled {
+      let source = c.isTNT ? await Listings.tntSource() : await Listings.providerSource(c.station)
+      if let source, let url = URL(string: source), await measure(url) != nil { result.best = -1 }
+    }
+    return result
   }
 
   static func working(_ c: Channel) async -> Int? {
-    for (index, raw) in c.urls.enumerated() {
-      if Task.isCancelled { return nil }
-      if let url = URL(string: raw), await playlist(url) { return index }
+    let previous = SourceBook.shared.read(c.urls)
+    let result = await probe(c, previous: previous)
+    if !Task.isCancelled { SourceBook.shared.save(result.scores) }
+    return result.best
+  }
+}
+
+// Local observations take priority over estimates from another network.
+final class SourceBook: @unchecked Sendable {
+  static let shared = SourceBook()
+  private let lock = NSLock()
+  private var entries = [String: SourceQuality]()
+  private var cloud = [String: SourceQuality]()
+  private let file = Directory.cache.deletingLastPathComponent().appendingPathComponent(
+    "source-speed.json")
+  private let writer = DispatchQueue(label: "tv.volna.quality")
+  private var scheduled = false
+  init() {
+    if let data = try? Data(contentsOf: file),
+      let saved = try? JSONDecoder().decode([String: SourceQuality].self, from: data)
+    {
+      entries = saved
     }
-    if c.hasProvider || c.isTNT {
-      let source = c.isTNT ? await Listings.tntSource() : await Listings.providerSource(c.station)
-      if let source, let url = URL(string: source), await playlist(url) { return -1 }
+  }
+  func importCloud(_ scores: [String: SourceQuality]) {
+    lock.lock()
+    defer { lock.unlock() }
+    cloud = scores
+  }
+  func read(_ urls: [String]) -> [String: SourceQuality] {
+    lock.lock()
+    defer { lock.unlock() }
+    var values = [String: SourceQuality]()
+    for address in urls {
+      let key = SourceQuality.key(address)
+      values[key] = entries[key]
     }
-    return nil
+    return values
+  }
+  func save(_ scores: [String: SourceQuality]) {
+    lock.lock()
+    defer { lock.unlock() }
+    for (key, value) in scores {
+      if let prior = entries[key],
+        prior.checked > value.checked || prior.blockedUntil > value.checked
+      {
+        continue
+      }
+      entries[key] = value
+    }
+    schedule()
+  }
+  private func schedule() {
+    if scheduled { return }
+    scheduled = true
+    writer.asyncAfter(deadline: .now() + 2) {
+      self.lock.lock()
+      let cutoff = Date().timeIntervalSince1970 - 86400
+      self.entries = self.entries.filter { $0.value.checked >= cutoff }
+      let snapshot = self.entries
+      self.scheduled = false
+      self.lock.unlock()
+      try? JSONEncoder().encode(snapshot).write(to: self.file, options: .atomic)
+    }
+  }
+  func observe(_ address: String, rate: Int, ms: Int) {
+    lock.lock()
+    defer { lock.unlock() }
+    let key = SourceQuality.key(address)
+    entries[key] = .sample(
+      entries[key], kbps: rate, ms: ms, at: Date().timeIntervalSince1970, stall: rate == 0)
+    schedule()
+  }
+  func ranked(_ urls: [String]) -> [String] {
+    lock.lock()
+    defer { lock.unlock() }
+    let now = Date().timeIntervalSince1970
+    func score(_ address: String) -> Double {
+      let key = SourceQuality.key(address)
+      if let local = entries[key], (0...21600).contains(now - local.checked) {
+        return local.score(at: now)
+      }
+      return (cloud[key]?.score(at: now) ?? 0) * 0.6
+    }
+    return urls.sorted { score($0) > score($1) }
   }
 }
 
@@ -96,14 +237,14 @@ struct Availability: Codable {
     Directory.cache.deletingLastPathComponent().appendingPathComponent("availability-v1.json")
   }
   static func load() -> Availability {
+    var state = Availability()
     if let data = try? Data(contentsOf: file),
-      let state = try? JSONDecoder().decode(Availability.self, from: data)
+      let cached = try? JSONDecoder().decode(Availability.self, from: data)
     {
-      return state
+      state = cached
     }
     let seed: [String: Int] = Directory.resource("availability")
-    var state = Availability()
-    for (id, index) in seed {
+    for (id, index) in seed where state.records[id] == nil {
       state.records[id] = Record(failures: index == -2 ? 2 : 0, index: index, due: 0)
     }
     return state
