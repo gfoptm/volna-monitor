@@ -40,13 +40,29 @@ def split(raw):
         pass
 
 
+def markets(raw):
+    # Distribution platforms may label two markets with the same tvg-id.
+    pattern = r'(?:^|[./_-])(?:samsung|rakuten|vizio|lg|roku|tcl|xumo)?(us|ca|uk|gb|au|nz|de|fr|es|it|br|mx|in|ru|kz|by)(?=[./_-])'
+    return {v if v!='gb' else 'uk' for v in re.findall(pattern,raw.lower())}
+
+
+def correct_edition(raw, channel):
+    version = channel['id'].partition('|')[2].lower()
+    expected = {'uk' if version=='gb' else version} if version in (
+        'us','ca','uk','gb','au','nz','de','fr','es','it','br','mx','in','ru','kz','by') else set()
+    if not expected:
+        expected = {v for u in channel['urls'] for v in markets(u)}
+    hints = markets(raw)
+    return not expected or not hints or bool(expected & hints)
+
+
 def eligible(raw, channel):
     p = split(raw)
     if not p or not re.fullmatch(r'https://[a-z0-9.-]+/[a-zA-Z0-9._~+/:@-]+\.m3u8', raw) or len(raw)>512:
         return False
     if '..' in raw or '/manifest/' in raw or 'takedownslate' in raw.lower():
         return False
-    if channel['id'] in AMBIGUOUS:
+    if channel['id'] in AMBIGUOUS or not correct_edition(raw,channel):
         return False
     if channel['id'].startswith(('Russia1.ru|','Russia24.ru|')):
         version = channel['id'].split('|')[1]
@@ -212,10 +228,38 @@ def advancing(a,b):
     return bool(a and b and a[2]!=b[2] and (b[0]>a[0] or a[1]!=b[1]))
 
 
+def prune_editions(state, channels):
+    rows = {c['id']: c for c in state['channels']}
+    extras = state.get('discovered', {})
+    for key in list(extras):
+        for raw in list(extras[key]):
+            if key in channels and eligible(raw, channels[key]):
+                continue
+            extras[key].remove(raw)
+            h = digest(raw)
+            if key not in rows or h not in rows[key]['urls']:
+                continue
+            row = rows[key]
+            i = row['urls'].index(h)
+            row['urls'].pop(i)
+            state.get('reserveFailures',{}).pop(h,None)
+            rec = state['health']['records'].get(key)
+            if rec and rec['index'] > i:
+                rec['index'] -= 1
+            elif rec and rec['index'] == i:
+                active = working(state,row,time.time())
+                rec['index'] = row['urls'].index(active[0]) if active else -2
+                if not active:
+                    rec.update(failures=2,due=0)
+        if not extras[key]:
+            del extras[key]
+
+
 def main():
     file=Path('monitor-v1.json')
     state=json.loads(file.read_text())
     channels={c['id']:c for c in json.loads(Path('base.json').read_text())}
+    prune_editions(state,channels)
     slot=int(time.time()//1800)
     entries,lists=index_rows(channels,slot)
     now=int(time.time())
