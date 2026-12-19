@@ -1,0 +1,43 @@
+name: Volna
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '13,43 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+jobs:
+  probe:
+    if: github.event.repository.private == false && github.ref == 'refs/heads/main'
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Restore last complete report
+        run: |
+          if git ls-remote --exit-code origin refs/heads/results; then
+            git fetch --depth=1 origin refs/heads/results
+            git show FETCH_HEAD:monitor-v1.json > monitor-v1.json
+          else
+            test "$?" = 2
+          fi
+      - name: Discover and probe
+        run: |
+          swiftc Directory.swift Health.swift Monitor.swift Scan.swift -o scan
+          ./scan
+      - name: Replace results branch atomically
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          blob=$(git hash-object -w monitor-v1.json)
+          tree=$(printf '100644 blob %s\tmonitor-v1.json\n' "$blob" | git mktree)
+          head=$(git commit-tree "$tree" -m 'Latest Volna checks')
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push --force origin "$head:refs/heads/results"
