@@ -1,0 +1,32 @@
+name: Volna timer
+on:
+  workflow_dispatch:
+    inputs:
+      test:
+        type: boolean
+        default: false
+        description: One-minute integration check
+permissions:
+  actions: write
+concurrency:
+  group: volna-clock
+  cancel-in-progress: true
+jobs:
+  tick:
+    if: github.event.repository.private == false && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.test && 'volna-test' || 'volna-30m' }}
+    timeout-minutes: 3
+    steps:
+      - name: Check elapsed time and start one scan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MIN_SECONDS: ${{ inputs.test && '55' || '1795' }}
+        run: |
+          set -euo pipefail
+          start=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
+          elapsed=$(($(date +%s) - $(date -d "$start" +%s)))
+          echo "Elapsed $elapsed seconds"
+          # Fail closed if the environment was removed or its timer was shortened.
+          test "$elapsed" -ge "$MIN_SECONDS"
+          gh workflow run monitor.yml --repo "$GITHUB_REPOSITORY" --ref main -f timer=true

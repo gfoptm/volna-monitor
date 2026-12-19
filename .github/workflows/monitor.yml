@@ -2,17 +2,49 @@ name: Volna
 on:
   push:
     branches: [main]
+    paths-ignore: ['.github/workflows/**']
   workflow_dispatch:
+    inputs:
+      timer:
+        type: boolean
+        default: false
+        description: Started by the cloud timer
   schedule:
-    - cron: '13,43 * * * *'
+    - cron: '07,37 * * * *'
 permissions:
   contents: write
 concurrency:
   group: monitor
   cancel-in-progress: false
 jobs:
-  probe:
+  arm:
     if: github.event.repository.private == false && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+      contents: read
+    timeout-minutes: 3
+    outputs:
+      scan: ${{ steps.guard.outputs.scan }}
+    steps:
+      - id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # The cron trigger repairs a missing timer without resetting a healthy timer.
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            last=$(gh api "repos/$GITHUB_REPOSITORY/commits/results" --jq .commit.committer.date || true)
+            if [[ -n "$last" ]] && (( $(date +%s) - $(date -d "$last" +%s) < 1620 )); then
+              echo 'Recent report, no duplicate scan'
+              exit 0
+            fi
+          fi
+          echo 'scan=true' >> "$GITHUB_OUTPUT"
+          gh workflow run clock.yml --repo "$GITHUB_REPOSITORY" --ref main
+  probe:
+    needs: arm
+    if: always() && !cancelled() && needs.arm.outputs.scan == 'true'
     runs-on: macos-15
     timeout-minutes: 28
     steps:
