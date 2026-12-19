@@ -1,0 +1,10 @@
+{
+  "providers": [
+    "amagi.tv", "wurl.tv", "wurl.com", "bozztv.com", "frequency.stream",
+    "klowdtv.com", "edgenextcdn.net", "tangotv.in", "pishow.tv",
+    "ottera.tv", "otteravision.com", "transmit.live", "sofast.tv",
+    "nbcuni.com", "roku.com", "samsungtv.plus", "nhkworld.jp",
+    "smotrim.ru", "cdnvideo.ru", "mediacdn.ru", "bonus-tv.ru",
+    "ntv.ru", "teletarget.ru", "tvspb.ru", "rt.com", "rbc.ru"
+  ]
+}

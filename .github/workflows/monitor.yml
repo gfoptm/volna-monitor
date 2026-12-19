@@ -40,6 +40,13 @@ jobs:
         run: |
           swiftc Directory.swift Health.swift Monitor.swift Scan.swift -o scan
           ./scan
+          python3 - <<'PY'
+          import subprocess
+          try:
+              subprocess.run(['python3','discover.py'],timeout=260,check=True)
+          except (subprocess.TimeoutExpired, subprocess.CalledProcessError):
+              print("::warning::Search incomplete. Publishing health checks and retained reserves.")
+          PY
       - name: Replace results branch atomically
         if: always() && (steps.scan.outcome == 'success' || steps.scan.outcome == 'failure')
         env:

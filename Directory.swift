@@ -75,7 +75,8 @@ enum Directory {
   static func sorted(_ data: [Channel]) -> [Channel] {
     data.sorted { ($0.rank, $0.name.lowercased()) < ($1.rank, $1.name.lowercased()) }
   }
-  static func local() -> [Channel] {
+  static func local() -> [Channel] { attached(baseCatalog(), learned) }
+  static func baseCatalog() -> [Channel] {
     for file in [cache, Bundle.main.url(forResource: "catalog", withExtension: "json")].compactMap({
       $0
     }) {
@@ -209,7 +210,44 @@ enum Directory {
     return output
   }
 
-  // This file is bundled with the application. Never accept a URL from a health report.
+  static let providers: [String] = {
+    let rules: [String: [String]] = resource("discovery")
+    return rules["providers"] ?? []
+  }()
+  static func approved(_ raw: String, for c: Channel) -> Bool {
+    guard raw.utf8.count <= 512, !raw.contains(".."), !raw.contains("/manifest/"),
+      raw.range(
+        of: #"^https://[a-z0-9.-]+/[a-zA-Z0-9._~+/:@-]+\.m3u8$"#, options: .regularExpression)
+        != nil,
+      let url = URL(string: raw), let host = url.host, url.user == nil, url.port == nil,
+      providers.contains(where: { host == $0 || host.hasSuffix("." + $0) })
+        || c.urls.contains(where: { URL(string: $0)?.host == host })
+    else { return false }
+    if c.station == "Russia1.ru" || c.station == "Russia24.ru" {
+      let region = c.regional ? String(c.id.split(separator: "|").last!.dropFirst(7)) : "0"
+      return url.path.hasPrefix(
+        "/vgtrk/" + region + "/" + (c.station == "Russia1.ru" ? "russia1-" : "russia24-"))
+    }
+    return true
+  }
+  static func attached(_ base: [Channel], _ extra: [String: [String]]) -> [Channel] {
+    guard !extra.isEmpty else { return base }
+    var safe = [String: [String]]()
+    let known = Set(base.flatMap(\.urls))
+    for c in base {
+      guard let urls = extra[c.id], urls.count <= 3 else { continue }
+      safe[c.id] = urls.filter { !known.contains($0) && approved($0, for: c) }
+    }
+    return addReserves(base, from: safe)
+  }
+  static var learned: [String: [String]] {
+    #if os(tvOS)
+      return UserDefaults.standard.dictionary(forKey: "discovered-v1") as? [String: [String]] ?? [:]
+    #else
+      return [:]
+    #endif
+  }
+
   static func addReserves(_ channels: [Channel], from sources: [String: [String]]) -> [Channel] {
     channels.map { channel in
       var copy = channel
@@ -238,7 +276,7 @@ enum Directory {
     let data = try await download()
     try Task.checkCancellation()
     try JSONEncoder().encode(data).write(to: cache, options: .atomic)
-    return data
+    return attached(data, learned)
   }
 }
 

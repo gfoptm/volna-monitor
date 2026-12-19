@@ -1,5 +1,5 @@
-import Foundation
 import CryptoKit
+import Foundation
 
 /// One atomic snapshot per machine. No history, favorites or video data.
 struct MonitorSnapshot: Codable {
@@ -9,6 +9,9 @@ struct MonitorSnapshot: Codable {
   var saved: TimeInterval = 0
   var checks: Int = 0
   var speeds: [String: SourceQuality]?
+  var discovered: [String: [String]]?
+  var reserveFailures: [String: Int]?
+  var search: [String: Int]?
 
   static var now: TimeInterval { Date().timeIntervalSince1970 }
   static let filename = "monitor-v1.json"
@@ -186,7 +189,20 @@ extension MonitorSnapshot {
     return report
   }
 
-  // Never play arbitrary URLs from an external report. Match the locally approved feed list.
+  func acceptedReserves(_ base: [Channel]) -> [String: [String]]? {
+    guard let discovered else { return nil }
+    let identities = Dictionary(channels.map { ($0.id, $0.urls) }, uniquingKeysWith: { a, _ in a })
+    var accepted = [String: [String]]()
+    for c in Directory.attached(base, discovered) {
+      guard let urls = discovered[c.id], let hashes = identities[c.id],
+        c.urls.map(Self.fingerprint) == hashes
+      else { continue }
+      let valid = urls.filter { c.urls.contains($0) && speeds?[Self.fingerprint($0)] != nil }
+      if !valid.isEmpty { accepted[c.id] = valid }
+    }
+    return accepted
+  }
+
   func mergeCloud(_ list: [Channel], into state: inout Availability, at time: TimeInterval) {
     if let speeds { SourceBook.shared.importCloud(speeds) }
     let urls = Dictionary(channels.map { ($0.id, $0.urls) }, uniquingKeysWith: { a, _ in a })
@@ -194,7 +210,9 @@ extension MonitorSnapshot {
       guard let r = health.records[c.id], let checked = r.checked,
         (0...5400).contains(time - checked), checked > (state.records[c.id]?.checked ?? 0)
       else { continue }
-      if r.failures == 0 && (c.urls.indices.contains(r.index) || (r.index == -1 && (c.hasProvider || c.isTNT))) {
+      if r.failures == 0
+        && (c.urls.indices.contains(r.index) || (r.index == -1 && (c.hasProvider || c.isTNT)))
+      {
         state.mark(c.id, working: r.index, at: checked)
       } else if r.failures >= 2 {
         // Geographic restrictions differ. Let the device decide whether to hide this channel.

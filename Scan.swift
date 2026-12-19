@@ -5,7 +5,10 @@ import Foundation
     let file = URL(fileURLWithPath: MonitorSnapshot.filename)
     guard !Directory.allowed.isEmpty else { throw CocoaError(.fileReadUnknown) }
     let previous = MonitorSnapshot.read(file)
-    let channels = try await Directory.download()
+    let base = try await Directory.download()
+    try JSONEncoder().encode(base).write(to: URL(fileURLWithPath: "base.json"), options: .atomic)
+    let previousReserves = previous?.discovered ?? [:]
+    let channels = Directory.attached(base, previousReserves)
     guard channels.count >= max(50, (previous?.channels.count ?? 0) / 2) else {
       throw URLError(.cannotParseResponse)
     }
@@ -56,6 +59,33 @@ import Foundation
     }
     print("Checked \(state.checks-before) of \(due.count) due")
     guard state.checks > 0 else { throw URLError(.cannotLoadFromNetwork) }
+    var discovered = [String: [String]]()
+    var failures = [String: Int]()
+    for i in channels.indices {
+      let primaryCount = base[i].urls.count
+      for index in channels[i].urls.indices.reversed() where index >= primaryCount {
+        let url = channels[i].urls[index]
+        let key = MonitorSnapshot.fingerprint(url)
+        let score = scores[key]
+        var count = previous?.reserveFailures?[key] ?? 0
+        if let score, score.checked > (previousScores[key]?.checked ?? 0) {
+          count = score.blockedUntil > 0 ? count + 1 : 0
+        }
+        if count >= 3 {
+          masked[i].urls.remove(at: index)
+          scores.removeValue(forKey: key)
+          let id = channels[i].id
+          if let best = state.health.records[id]?.index, best > index {
+            state.health.records[id]?.index = best - 1
+          }
+        } else {
+          discovered[channels[i].id, default: []].insert(url, at: 0)
+          failures[key] = count
+        }
+      }
+    }
+    state.discovered = discovered
+    state.reserveFailures = failures
     state.speeds = scores
     state.channels = masked
     try state.store(file)

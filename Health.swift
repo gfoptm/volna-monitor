@@ -111,7 +111,9 @@ enum HLSCheck {
     var scores = [String: SourceQuality]()
   }
 
-  static func probe(_ c: Channel, previous: [String: SourceQuality]) async -> Probe {
+  static func probe(_ c: Channel, previous: [String: SourceQuality], allowProvider: Bool = true)
+    async -> Probe
+  {
     var result = Probe()
     var highest = -Double.infinity
     for (index, address) in c.urls.enumerated() {
@@ -129,7 +131,7 @@ enum HLSCheck {
         highest = quality.score(at: now)
       }
     }
-    if result.best == nil && (c.hasProvider || c.isTNT) && !Task.isCancelled {
+    if allowProvider && result.best == nil && (c.hasProvider || c.isTNT) && !Task.isCancelled {
       let source = c.isTNT ? await Listings.tntSource() : await Listings.providerSource(c.station)
       if let source, let url = URL(string: source), await measure(url) != nil { result.best = -1 }
     }
@@ -252,10 +254,11 @@ struct Availability: Codable {
   func save() { try? JSONEncoder().encode(self).write(to: Self.file, options: .atomic) }
   func active(_ id: String) -> Bool { (records[id]?.failures ?? 2) < 2 }
   func ordered(_ c: Channel) -> Channel {
-    guard let preferred = records[c.id]?.index, preferred > 0, c.urls.indices.contains(preferred)
-    else { return c }
     var copy = c
-    copy.urls.swapAt(preferred, 0)
+    if let preferred = records[c.id]?.index, preferred > 0, c.urls.indices.contains(preferred) {
+      copy.urls.swapAt(preferred, 0)
+    }
+    copy.urls = SourceBook.shared.ranked(copy.urls)
     return copy
   }
   mutating func mark(_ id: String, working: Int?, at time: TimeInterval, fromPlayer: Bool = false) {
