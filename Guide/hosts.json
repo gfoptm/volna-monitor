@@ -2,17 +2,143 @@
   "2x2.ru|SD": [
     "bl.rutube.ru"
   ],
-  "360News.ru|SD": [
-    "edge-tv-ll.facecast.io",
-    "live-vgtrksmotrim.cdnvideo.ru"
-  ],
   "360.ru|SD": [
     "cdn-evacoder-tv.facecast.io",
     "edge-tv-ll.facecast.io",
     "live-vgtrksmotrim.cdnvideo.ru"
   ],
+  "360News.ru|SD": [
+    "edge-tv-ll.facecast.io",
+    "live-vgtrksmotrim.cdnvideo.ru"
+  ],
+  "3ABNKids.us|SD": [
+    "3abn.bozztv.com"
+  ],
+  "ADNTVPlus.fr|SD": [
+    "d3b73b34o7cvkq.cloudfront.net"
+  ],
+  "ALLBLKGems.us|SD": [
+    "amc-allblk-gems-1-us.vizio.wurl.tv"
+  ],
+  "AMCThrillers.us|SD": [
+    "amc-rushbyamc-1-us.vizio.wurl.tv"
+  ],
+  "AMCenEspanol.us|SD": [
+    "amc-amcespanol-1-us.vizio.wurl.tv"
+  ],
+  "AMGTV.us|SD": [
+    "2-fss-2.streamhoster.com"
+  ],
+  "ARTFLIXMovieClassics.us|SD": [
+    "amogonetworx-artflix-1-se.samsung.wurl.tv",
+    "amogonetworx-artflix-1-nl.samsung.wurl.tv"
+  ],
+  "AVASeries.ir|SD": [
+    "avaserieshls.wns.live"
+  ],
+  "AakaashAath.in|SD": [
+    "cdn.pishow.tv",
+    "samitaorigin.tangotv.in"
+  ],
+  "AbazaTV.ru|SD": [
+    "public.apsny.camera"
+  ],
+  "AbsoluteRealitybyWETV.us|SD": [
+    "amc-absolutereality-1-us.plex.wurl.tv"
+  ],
+  "AceTV.us|KCKSLD": [
+    "2-fss-1.streamhoster.com"
+  ],
+  "AceTV.us|SD": [
+    "c.streamhoster.com"
+  ],
+  "AdventureEarth.de|SD": [
+    "a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com",
+    "autentic-adventure-earth-1-gb.samsung.wurl.tv",
+    "autentic-adventure-earth-1-eu.rakuten.wurl.tv"
+  ],
+  "AfarinTV.iq|SD": [
+    "65f16f0fdfc51.streamlock.net"
+  ],
+  "Aflam.sa|SD": [
+    "shd-amg-fast.edgenextcdn.net"
+  ],
+  "AfraFilm.ir|SD": [
+    "afrafhls.wns.live"
+  ],
+  "AlSouriyaTV.sy|HD": [
+    "shd-gcp-live.edgenextcdn.net"
+  ],
+  "AllRealitybyWEtv.us|SD": [
+    "amc-absolutereality-1-us.vizio.wurl.tv"
+  ],
+  "AllTimeMovies.in|SD": [
+    "samitaorigin.tangotv.in"
+  ],
+  "AllWeddingsWEtv.us|SD": [
+    "amc-allweddings-1-us.xumo.wurl.tv"
+  ],
+  "AlloCine.cm|SD": [
+    "d1yl6bf4hrzbr0.cloudfront.net"
+  ],
+  "AlrightTV.in|SD": [
+    "d3c7vdfq3tyeyw.cloudfront.net"
+  ],
+  "AmericanCrimeChannel.pl|Poland": [
+    "d39g1vxj2ef6in.cloudfront.net"
+  ],
+  "AmritaTV.in|SD": [
+    "p-tr1.planetcast.in",
+    "ddash74r36xqp.cloudfront.net"
+  ],
+  "AndTV.in|International": [
+    "3f56f997.wurl.com"
+  ],
+  "AngelTV.in|Russian": [
+    "janya-digimix.akamaized.net"
+  ],
+  "AngerManagementChannel.us|SD": [
+    "amg00346-vizioinc-angermgmtvizio-vizious-ju2sh.amagi.tv",
+    "amg00353-lionsgatestudio-angermgmt-samsungau-o9jg9.amagi.tv"
+  ],
+  "AnjanTV.in|SD": [
+    "mumt06.tangotv.in",
+    "cdn.pishow.tv"
+  ],
+  "Antena21.do|HD": [
+    "ddycmnicl95kp.cloudfront.net"
+  ],
+  "AntiquesRoadshowUK.us|SD": [
+    "bbc-antiquesroadshowuk-1-us.vizio.wurl.tv",
+    "dbbg0ax8bgo7d.cloudfront.net",
+    "bbc-antiquesroadshowuk-1-us.roku.wurl.tv",
+    "bbc-antiquesroadshowuk-1-us.xumo.wurl.tv"
+  ],
+  "ApsuaTV.ge|SD": [
+    "gcmx3v3owcj.a.trbcdn.net"
+  ],
+  "AreWeThereYet.us|SD": [
+    "amg00353-lionsgatestudio-arewethereyet-samsunguk-6h2ju.amagi.tv"
+  ],
   "Arkhyz24.ru|SD": [
     "live.mediacdn.ru"
+  ],
+  "Arktika24.ru|SD": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Asianet.in|HD": [
+    "da86m1sqpm3o0.cloudfront.net"
+  ],
+  "AsianetCinema.in|SD": [
+    "b-tr1.planetcast.in",
+    "p-tr1.planetcast.in",
+    "d2de7cj2i2iwkc.cloudfront.net"
+  ],
+  "AsianetMiddleEast.in|SD": [
+    "samitaorigin.tangotv.in"
+  ],
+  "AsianetMovies.in|SD": [
+    "da86m1sqpm3o0.cloudfront.net"
   ],
   "Astrahan24.ru|SD": [
     "streaming.astrakhan.ru"
@@ -23,17 +149,139 @@
   "AstrahanRuTV.ru|SD": [
     "streaming.astrakhan.ru"
   ],
-  "Belgorod24.ru|SD": [
-    "belnovosti.cdn.easyhoster.ru"
+  "AtHomewithFamilyHandyman.us|SD": [
+    "4279a62a.wurl.com"
   ],
-  "BigAsia.ru|SD": [
-    "live-bigasia.cdnvideo.ru"
+  "AtfalMawahebTV.sa|SD": [
+    "5d658d7e9f562.streamlock.net",
+    "5aafcc5de91f1.streamlock.net"
+  ],
+  "AuroraArte.it|SD": [
+    "59d7d6f47d7fc.streamlock.net"
+  ],
+  "AutenticHistory.de|SD": [
+    "autentic-autentichistory-1-gb.samsung.wurl.tv",
+    "9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com"
+  ],
+  "B4UBhojpuri.in|SD": [
+    "p-tr1.planetcast.in",
+    "mumt05.tangotv.in",
+    "streams.tangotv.in"
+  ],
+  "B4UKadak.in|SD": [
+    "streams.tangotv.in",
+    "cdn.pishow.tv",
+    "mumt06.tangotv.in"
+  ],
+  "B4UMovies.in|India": [
+    "cdn.pishow.tv"
+  ],
+  "BBCDrama.uk|Spain": [
+    "amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv"
+  ],
+  "BBCEarth.uk|US": [
+    "amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv",
+    "amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv"
   ],
   "BST.ru|SD": [
     "bsttv.bonus-tv.ru"
   ],
+  "BabAlHara.sa|SD": [
+    "shd-amg-fast.edgenextcdn.net"
+  ],
+  "BabyFirst.us|US": [
+    "cdn.fast.jwp.services"
+  ],
+  "BabySharkTV.us|Poland": [
+    "c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com"
+  ],
+  "BabySharkTV.us|SD": [
+    "newidco-babysharktv-1-eu.rakuten.wurl.tv",
+    "newidco-babysharktv-1-us.roku.wurl.tv"
+  ],
+  "Bashkortostan24.ru|SD": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Belarus4.by|Gomel": [
+    "live.dc.beltelecom.by"
+  ],
+  "Belgorod24.ru|SD": [
+    "belnovosti.cdn.easyhoster.ru"
+  ],
+  "BestofDrPhil.us|SD": [
+    "44afb29d.wurl.com"
+  ],
+  "BhojpuriCinema.in|SD": [
+    "live-bhojpuri.akamaized.net",
+    "amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv",
+    "streams.tangotv.in",
+    "mumt05.tangotv.in"
+  ],
+  "BigAsia.ru|SD": [
+    "live-bigasia.cdnvideo.ru"
+  ],
+  "BloombergOriginals.us|Poland": [
+    "e96a7526.wurl.com"
+  ],
+  "BloombergOriginals.us|SD": [
+    "86fdc85a.wurl.com"
+  ],
+  "Boing.it|HD": [
+    "boing.akamaized.net"
+  ],
+  "BonchesLatinosTV.do|SD": [
+    "5790d294af2dc.streamlock.net"
+  ],
+  "BounceXL.us|SD": [
+    "cdn-uw2-prod.tsv2.amagi.tv",
+    "9286b882.wurl.com"
+  ],
+  "BratTV.us|SD": [
+    "streams2.sofast.tv",
+    "brat-samsung-us.amagi.tv"
+  ],
+  "BuenaTV.pr|SD": [
+    "59825a54e4454.streamlock.net"
+  ],
+  "Buzzr.us|SD": [
+    "buzzrota-ono.amagi.tv"
+  ],
+  "CGEntertainment.it|SD": [
+    "cgentertainment-cgtv-1-it.samsung.wurl.tv"
+  ],
+  "CGTNRussian.cn|SD": [
+    "russian-liveali.cgtn.com"
+  ],
+  "CINDIETV.br|HD": [
+    "cc-hqw8u5r1nshjc.akamaized.net"
+  ],
+  "CMalayalamTV.ca|SD": [
+    "2-fss-2.streamhoster.com"
+  ],
+  "CNAOriginals.sg|SD": [
+    "amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv",
+    "amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv"
+  ],
+  "CafeFilm.ir|SD": [
+    "cafefhls.wns.live"
+  ],
+  "Caillou.fr|SD": [
+    "do7nccdsswstc.cloudfront.net"
+  ],
+  "CameraSmileTV.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "CampSpoopy.us|SD": [
+    "stream.ads.ottera.tv"
+  ],
+  "Canal9Link.ar|SD": [
+    "617c5175c970b.streamlock.net"
+  ],
   "Carousel.ru|SD": [
     "stream.smotrim.ru"
+  ],
+  "Cartoonito.it|HD": [
+    "boing.akamaized.net"
   ],
   "Channel10.ru|SD": [
     "bl.rutube.ru"
@@ -42,18 +290,435 @@
     "12channel.bonus-tv.ru",
     "12channel.bonus-tv.ru"
   ],
+  "Channel9.il|SD": [
+    "contact.gostreaming.tv"
+  ],
+  "Chithiram.in|SD": [
+    "cdn.pishow.tv"
+  ],
+  "ChromaTV.br|SD": [
+    "5c483b9d1019c.streamlock.net"
+  ],
+  "CineFriki.es|SD": [
+    "d2mr4fu91mjx9m.cloudfront.net",
+    "zylo-cinefriki-rakuten.amagi.tv"
+  ],
+  "CineNanar.fr|SD": [
+    "zylo-cinenanar-rakuten.amagi.tv"
+  ],
+  "CineRomantico.us|SD": [
+    "d1si3n1st4nkgb.cloudfront.net"
+  ],
+  "CineSony.us|SD": [
+    "a-cdn.klowdtv.com"
+  ],
+  "CineWestern.es|SD": [
+    "d2nq34q0i1r3la.cloudfront.net"
+  ],
+  "CineWestern.fr|SD": [
+    "amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv"
+  ],
+  "Clan.es|SD": [
+    "stream.ads.ottera.tv"
+  ],
+  "ClassicArtsShowcase.us|SD": [
+    "classicarts.akamaized.net"
+  ],
+  "ClassicCinema.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "ClassicTV.ir|SD": [
+    "clshls.wns.live"
+  ],
+  "ColorsKannada.in|HD": [
+    "da86m1sqpm3o0.cloudfront.net"
+  ],
+  "ColorsMENA.in|HD": [
+    "da86m1sqpm3o0.cloudfront.net"
+  ],
+  "ColorsMarathi.in|HD": [
+    "da86m1sqpm3o0.cloudfront.net"
+  ],
+  "ColorsTamil.in|HD": [
+    "da86m1sqpm3o0.cloudfront.net"
+  ],
+  "ColosalTV.cr|SD": [
+    "5eac7b031d945.streamlock.net"
+  ],
+  "ComedyTV.us|SD": [
+    "a-cdn.klowdtv.com"
+  ],
+  "Condavision.es|SD": [
+    "5f71743aa95e4.streamlock.net"
+  ],
+  "CourtTV.us|SD": [
+    "cdn-uw2-prod.tsv2.amagi.tv",
+    "content.uplynk.com"
+  ],
+  "Crime360.us|SD": [
+    "f82e592c.wurl.com",
+    "94a3e237.wurl.com"
+  ],
+  "CuriosityNOW.de|EN": [
+    "eafbca58.wurl.com"
+  ],
+  "DDBharati.in|SD": [
+    "d2lk5u59tns74c.cloudfront.net"
+  ],
+  "DDMalayalam.in|SD": [
+    "d2lk5u59tns74c.cloudfront.net"
+  ],
+  "DDMizoram.in|SD": [
+    "d2lk5u59tns74c.cloudfront.net"
+  ],
+  "DDNational.in|HD": [
+    "d3qs3d2rkhfqrt.cloudfront.net",
+    "streams.tangotv.in",
+    "mumbai-edge.smartplaytv.in"
+  ],
+  "DDNational.in|SD": [
+    "cdn.pishow.tv"
+  ],
+  "DDPunjabi.in|SD": [
+    "d3qs3d2rkhfqrt.cloudfront.net"
+  ],
+  "DW.de|Russian": [
+    "dwamdstream110.akamaized.net"
+  ],
   "Dagestan.ru|SD": [
     "dagestan.mediacdn.ru"
   ],
+  "Dangal2.in|SD": [
+    "live-dangal2.akamaized.net",
+    "streams.tangotv.in"
+  ],
+  "DarkMatterTV.us|SD": [
+    "tricoast-tv-dark-matter-01-us.ono.wurl.tv"
+  ],
+  "DarshanaTV.in|SD": [
+    "yuppparoriglin.akamaized.net",
+    "mumt04.tangotv.in",
+    "cdn.pishow.tv"
+  ],
+  "Dateline247.us|SD": [
+    "dz59iptwz5rxs.cloudfront.net",
+    "d4whmvwm0rdvi.cloudfront.net",
+    "d1si3n1st4nkgb.cloudfront.net"
+  ],
+  "DeadlyWomen.us|UK": [
+    "d1mgh147xpmgs8.cloudfront.net"
+  ],
+  "DealorNoDeal.us|SD": [
+    "amg00627-amg00627c21-amgplt0022-zs.playout.now3.amagi.tv",
+    "amg00627-banijaygroup-dealornodeal-samsungnz-swf41.amagi.tv",
+    "amg00627-banijaygroup-dealornodeal-samsungau-si7xg.amagi.tv"
+  ],
+  "DoctorWhoClassic.us|US": [
+    "bbc-classicdrwho-1-us.vizio.wurl.tv",
+    "bbc-classicdrwho-1-us.xumo.wurl.tv",
+    "bbc-classicdrwho-1-us.roku.wurl.tv"
+  ],
+  "DocuBayTV.in|SD": [
+    "cc-mgr91yrk4pehy.akamaized.net"
+  ],
+  "DocumentaryPlus.us|US": [
+    "ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com"
+  ],
+  "DogtheBountyHunter.us|UK": [
+    "amg00276-amg00276c11-rakuten-uk-3446.playouts.now.amagi.tv"
+  ],
+  "DontTellTheBride.uk|SD": [
+    "lds-donttellbride-rakuten.amagi.tv"
+  ],
+  "DryBarComedyPlus.us|SD": [
+    "drybar-drybarcomedy-1-ca.samsung.wurl.tv",
+    "drybar-drybarcomedy-1-us.samsung.wurl.tv",
+    "drybar-drybarcomedy-1-au.samsung.wurl.tv",
+    "drybar-drybarcomedy-1-nz.samsung.wurl.tv"
+  ],
+  "E24.in|SD": [
+    "amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv",
+    "mumt04.tangotv.in"
+  ],
+  "EBS.us|HD": [
+    "rpn.bozztv.com"
+  ],
+  "EBSCinema.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "EDNTV.hn|SD": [
+    "60417ddeaf0d9.streamlock.net"
+  ],
+  "ESTV.us|SD": [
+    "a-cdn.klowdtv.com"
+  ],
+  "ETVCinema.in|HD": [
+    "d9cjzj20aa5ed.cloudfront.net",
+    "d19no2mbkwydgn.cloudfront.net",
+    "d1z9okhs5q5o80.cloudfront.net"
+  ],
+  "ETVComedy.in|HD": [
+    "cc-wie8j8y69d2uy.akamaized.net"
+  ],
+  "ETVJosh.in|HD": [
+    "cc-uyh1ow5zouoio.akamaized.net"
+  ],
+  "ETVPlus.ee|SD": [
+    "sb.err.ee"
+  ],
+  "ETVPlus.in|HD": [
+    "d1uffhsps81sqa.cloudfront.net",
+    "d1qqzrxc7kpb0u.cloudfront.net",
+    "d2qbg25361k63d.cloudfront.net"
+  ],
+  "ETVTelugu.in|HD": [
+    "d1qkhu31k9gfli.cloudfront.net",
+    "d10e3zmc81rrji.cloudfront.net"
+  ],
+  "EmotionL.fr|SD": [
+    "rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv"
+  ],
+  "Enisey.ru|SD": [
+    "hls-eniseytv.cdnvideo.ru"
+  ],
+  "Enterr10Bangla.in|SD": [
+    "live-bangla.akamaized.net",
+    "amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv"
+  ],
+  "EpicBharat.in|Digital": [
+    "dt4psgz92awc5.cloudfront.net"
+  ],
+  "EpicBharat.in|SD": [
+    "mumt06.tangotv.in"
+  ],
+  "EpicBhojpuri.in|Digital": [
+    "cc-8hy4a26pz2uos.akamaized.net"
+  ],
+  "EpicBhojpuri.in|SD": [
+    "mumt01.tangotv.in"
+  ],
+  "EpicCrimes.in|SD": [
+    "cc-wsuyg2uxeak04.akamaized.net"
+  ],
+  "EpicKids.in|Digital": [
+    "cc-t8lqe1o99pszu.akamaized.net"
+  ],
+  "EpicTV.in|Digital": [
+    "d1fodel5fjpe8b.cloudfront.net"
+  ],
+  "EstrellaGames.us|SD": [
+    "cdn-uw2-prod.tsv2.amagi.tv"
+  ],
+  "EstrellaTV.us|SD": [
+    "estrellatv-plex.amagi.tv",
+    "cdn-uw2-prod.tsv2.amagi.tv",
+    "estrellatv-oando.amagi.tv",
+    "estrellatv-roku.amagi.tv",
+    "estrellatv-glewed.amagi.tv",
+    "estrellatv-xumo.amagi.tv"
+  ],
   "Eurasia.ru|SD": [
     "infochh.trkeurasia.ru"
+  ],
+  "EuronewsRussian.fr|SD": [
+    "cdn-euronews.akamaized.net"
+  ],
+  "ExtremaKidsTV.cr|HD": [
+    "627bb251f23c7.streamlock.net"
   ],
   "FONTV.ru|HD": [
     "fonstreams.mediacdn.ru",
     "fontvlive.mediacdn.ru"
   ],
+  "FX2.ir|SD": [
+    "toonixhls.wns.live"
+  ],
+  "FailArmy.us|Italy": [
+    "failarmy-international-it.samsung.wurl.tv"
+  ],
+  "FailArmy.us|Poland": [
+    "bd93cfed.wurl.com"
+  ],
+  "FailArmy.us|UK": [
+    "failarmy-international-gb.samsung.wurl.tv"
+  ],
+  "FailArmy.us|US": [
+    "failarmy-international-se.samsung.wurl.tv",
+    "failarmy-international-fi.samsung.wurl.tv",
+    "failarmy-international-in.samsung.wurl.tv",
+    "482d9335.wurl.com",
+    "failarmy-international-nl.samsung.wurl.tv",
+    "failarmy-international-no.samsung.wurl.tv",
+    "failarmy-international-mx.samsung.wurl.tv",
+    "failarmy-international-au.samsung.wurl.tv",
+    "failarmy-international-dk.samsung.wurl.tv"
+  ],
+  "FaktMarathi.in|SD": [
+    "cdn.pishow.tv"
+  ],
+  "FearFactor.us|US": [
+    "amg00627-banijaygroup-fearfactor-samsungau-9vdod.amagi.tv",
+    "amg00627-banijaygroup-fearfactor-samsungnz-zhrro.amagi.tv"
+  ],
+  "FilmRiseAnime.us|SD": [
+    "dvu7aia8rjlfm.cloudfront.net"
+  ],
+  "FilmRiseClassicTV.us|SD": [
+    "d2tv4k5moji5m7.cloudfront.net"
+  ],
+  "FilmRiseWestern.us|SD": [
+    "dz05z8iljgvbe.cloudfront.net"
+  ],
+  "FlowersTVUSA.us|SD": [
+    "yuppmedtaorire.akamaized.net"
+  ],
+  "FoxSoul.us|SD": [
+    "foxsoul-vizio.amagi.tv"
+  ],
+  "FrequenceNovelas.fr|SD": [
+    "d20oth1416y9a1.cloudfront.net"
+  ],
+  "FrightFlix.us|SD": [
+    "stream-us-east-1.getpublica.com"
+  ],
+  "GREATmovies.uk|UK": [
+    "amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv"
+  ],
+  "GREATromance.uk|UK": [
+    "amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv"
+  ],
+  "GTCPunjabi.in|SD": [
+    "gtc-yupp.vgcdn.net",
+    "gtcpunjabi.akamaized.net",
+    "cdn.ottlive.co.in",
+    "mumt01.tangotv.in",
+    "gtc.ottlive.co.in",
+    "neotv.ottlive.co.in",
+    "streams.tangotv.in"
+  ],
+  "GTCPunjabi.in|UK": [
+    "neotv.ottlive.co.in"
+  ],
+  "GTCPunjabi.in|US": [
+    "neotv.ottlive.co.in"
+  ],
+  "GalxyTV.us|SD": [
+    "stream-us-east-1.getpublica.com"
+  ],
+  "GameShowCentral.us|SD": [
+    "d56be438.wurl.com"
+  ],
+  "GameShowNetwork.us|East": [
+    "a-cdn.klowdtv.com"
+  ],
+  "GangaurTV.in|SD": [
+    "pbgangaur.wiseplayout.com",
+    "cdn.pishow.tv",
+    "mumt04.tangotv.in"
+  ],
+  "Getfactual.us|UK": [
+    "d1nhni5l2n8hjt.cloudfront.net"
+  ],
+  "GoldStar.ir|SD": [
+    "moviethls.wns.live"
+  ],
+  "GoldTV.it|SD": [
+    "5a1178b42cc03.streamlock.net"
+  ],
+  "Goldmines.in|SD": [
+    "cdn.pishow.tv",
+    "mumt04.tangotv.in",
+    "streams.tangotv.in"
+  ],
+  "Goldmines2.in|SD": [
+    "samitaorigin.tangotv.in"
+  ],
+  "GoldminesAction.in|SD": [
+    "samitaorigin.tangotv.in"
+  ],
+  "GoldminesBollywood.in|SD": [
+    "samitaorigin.tangotv.in",
+    "streams.tangotv.in"
+  ],
+  "GoldminesMovies.in|SD": [
+    "mumt04.tangotv.in",
+    "cdn.pishow.tv",
+    "streams.tangotv.in"
+  ],
+  "GrandCinema.tr|SD": [
+    "gcinemahls.wns.live"
+  ],
+  "GravitasMovies.us|SD": [
+    "d6dg3ebeih71x.cloudfront.net"
+  ],
+  "GreatEntertainmentTelevision.us|SD": [
+    "a-cdn.klowdtv.com"
+  ],
+  "GreenGoldTV.in|India": [
+    "cc-szrmqvu8zkg16.akamaized.net"
+  ],
+  "GritXtra.us|SD": [
+    "cdn-uw2-prod.tsv2.amagi.tv",
+    "286eba24.wurl.com"
+  ],
+  "GrjngoWesternMovies.de|SD": [
+    "amogonetworx-grjngo-3-se.samsung.wurl.tv",
+    "amogonetworx-grjngo-3-dk.samsung.wurl.tv",
+    "amogonetworx-grjngo-3-fi.samsung.wurl.tv",
+    "amogonetworx-grjngo-3-no.samsung.wurl.tv",
+    "amogonetworx-grjngo-3-lu.samsung.wurl.tv",
+    "amogonetworx-grjngo-3-gb.samsung.wurl.tv"
+  ],
   "Groznyj.ru|SD": [
     "balancer.facecast.io"
+  ],
+  "HallmarkMoviesMore.us|SD": [
+    "dbrb49pjoymg4.cloudfront.net"
+  ],
+  "HappyKids.us|SD": [
+    "mumbai-edge.smartplaytv.in"
+  ],
+  "HauntTV.ca|SD": [
+    "bamcahaunttvrakuten.amagi.tv",
+    "amg01446-blueantmediacan-haunttvaussam-samsungau-vcnai.amagi.tv",
+    "amg01446-blueantmediacan-haunttvaus-samsungnz-xo5xf.amagi.tv"
+  ],
+  "Heartland.us|Eastern": [
+    "2-fss-2.streamhoster.com"
+  ],
+  "HellsKitchen.us|UK": [
+    "itv-hellskitchen-rakuten.amagi.tv"
+  ],
+  "HiDost.in|SD": [
+    "samitaorigin.tangotv.in",
+    "cdn.pishow.tv"
+  ],
+  "Historia.es|SD": [
+    "d1k3vzh2ivy22k.cloudfront.net"
+  ],
+  "HistoryHit.uk|SD": [
+    "lds-timeline-rakuten.amagi.tv",
+    "timeline-samsung-uk.amagi.tv",
+    "ldsaaaaaa-timeline-samsungau-awedz.amagi.tv",
+    "cdn-apse1-prod.tsv2.amagi.tv",
+    "lds-timeline-plex.amagi.tv"
+  ],
+  "HollyWire.us|SD": [
+    "di1slo8304ver.cloudfront.net"
+  ],
+  "HomeMadeNation.us|SD": [
+    "3cfa9d89.wurl.com"
+  ],
+  "HomesUnderHammer.us|UK": [
+    "all3media-homes-under-the-hammer-1-gb.rakuten.wurl.tv",
+    "all3media-homes-under-the-hammer-1-dk.samsung.wurl.tv",
+    "all3media-homes-under-the-hammer-1-gb.samsung.wurl.tv",
+    "all3media-homes-under-the-hammer-1-fi.samsung.wurl.tv",
+    "all3media-homes-under-the-hammer-1-nz.samsung.wurl.tv",
+    "all3media-homes-under-the-hammer-1-no.samsung.wurl.tv",
+    "all3media-homes-under-the-hammer-1-au.samsung.wurl.tv",
+    "all3media-homes-under-the-hammer-1-se.samsung.wurl.tv",
+    "all3media-homes-under-the-hammer-1-nl.samsung.wurl.tv"
   ],
   "HopeChannelRussia.ru|SD": [
     "live-tvhope.cdnvideo.ru",
@@ -62,14 +727,272 @@
   "HorosheeKino.ru|SD": [
     "live-rian.cdnvideo.ru"
   ],
+  "HuzurTV.ru|SD": [
+    "hls-mycdn08724960135.cdnvideo.ru"
+  ],
+  "INSP.us|SD": [
+    "a-cdn.klowdtv.com"
+  ],
+  "INWILD.nl|SD": [
+    "amg00861-terninternation-inwild-samsungau-3qrga.amagi.tv",
+    "amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv",
+    "amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv"
+  ],
+  "IONMystery.us|SD": [
+    "bdd9b4ef.wurl.com"
+  ],
+  "IONPlus.us|East": [
+    "6358c493.wurl.com",
+    "cdn-uw2-prod.tsv2.amagi.tv"
+  ],
+  "ImpossibleQuizShow.us|SD": [
+    "bbc-impossible-1-us.roku.wurl.tv"
+  ],
   "Ingushetia.ru|SD": [
     "ingushetia.mediacdn.ru"
+  ],
+  "InsideCrime.us|UK": [
+    "amg00841-aenetworksukane-insidecrime-samsunguk-o968i.amagi.tv",
+    "aenetworks-insidecrime-rakuten.amagi.tv"
+  ],
+  "IntoCrime.fr|SD": [
+    "amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv"
+  ],
+  "ItageTV.ng|SD": [
+    "viewmedia7219.bozztv.com"
+  ],
+  "IuniorTV.it|SD": [
+    "5f22d76e220e1.streamlock.net"
+  ],
+  "JaihindTV.in|SD": [
+    "yuppnimrestreammum.akamaized.net",
+    "samitaorigin.tangotv.in"
+  ],
+  "JewishLifeTelevision.us|SD": [
+    "a-cdn.klowdtv.com"
+  ],
+  "JohnnyCarsonTV.us|SD": [
+    "vizioaaaa-johnnycarson-vizio-8fyqr.amagi.tv"
+  ],
+  "JudgeNosey.us|US": [
+    "amg00514-noseybaxterllc-realnosey-cineverse-tqbpv.amagi.tv"
+  ],
+  "JustforLaughsGags.us|SD": [
+    "streams2.sofast.tv",
+    "distributionsjustepourrire-justforlaughsgags-1-be.samsung.wurl.tv",
+    "distributionsjustepourrire-justforlaughsgags-1-fi.samsung.wurl.tv",
+    "distributionsjustepourrire-justforlaughsgags-1-mx.samsung.wurl.tv",
+    "distributionsjustepourrire-justforlaughsgags-1-no.samsung.wurl.tv",
+    "distributionsjustepourrire-justforlaughsgags-1-se.samsung.wurl.tv",
+    "distributionsjustepourrire-justforlaughsgags-1-lu.samsung.wurl.tv",
+    "distributionsjustepourrire-justforlaughsgags-1-nl.samsung.wurl.tv",
+    "distributionsjustepourrire-justforlaughsgags-1-dk.samsung.wurl.tv"
+  ],
+  "JusticeCentralTV.us|SD": [
+    "a-cdn.klowdtv.com"
+  ],
+  "KC2.rw|SD": [
+    "5c46fa289c89f.streamlock.net"
+  ],
+  "KCM.sg|SD": [
+    "cdn-apse1-prod.tsv2.amagi.tv"
+  ],
+  "KContentbyCJENM.us|SD": [
+    "d2q0mzb9bm4w5z.cloudfront.net"
+  ],
+  "KairaliWe.in|SD": [
+    "mumt01.tangotv.in",
+    "cdn.pishow.tv",
+    "streams.tangotv.in"
+  ],
+  "KalaignarMurasu.in|SD": [
+    "yuppmedtaorire.akamaized.net"
+  ],
+  "KanalDDrama.tr|SD": [
+    "cdn-uw2-prod.tsv2.amagi.tv"
+  ],
+  "KartoonChannel.us|SD": [
+    "d2z0ysa6dgxhlc.cloudfront.net",
+    "lightning-fnf-samsungaus.amagi.tv",
+    "hlspackager.akamaized.net",
+    "cdn-apse1-prod.tsv2.amagi.tv"
+  ],
+  "Kavkaz24.ru|SD": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "KeralaVision.in|SD": [
+    "samitaorigin.tangotv.in",
+    "cdn.pishow.tv"
+  ],
+  "KhushbooBangla.in|SD": [
+    "cdn.pishow.tv",
+    "mumt01.tangotv.in"
+  ],
+  "KiKA.de|SD": [
+    "kikahls.akamaized.net"
+  ],
+  "KidsFlix.us|SD": [
+    "stream-us-east-1.getpublica.com"
+  ],
+  "Kino1.ru|International": [
+    "autopilot.catcast.tv"
   ],
   "KlukvaTV.ru|SD": [
     "klukva.mediacdn.ru"
   ],
+  "KomalaTV.se|SD": [
+    "komhls.wns.live"
+  ],
+  "KongressTV.ru|SD": [
+    "stitch.teletarget.ru"
+  ],
+  "KoogiTV.eg|SD": [
+    "5d658d7e9f562.streamlock.net"
+  ],
+  "KurajTV.ru|SD": [
+    "bsttv.bonus-tv.ru"
+  ],
+  "Kurdsat.iq|SD": [
+    "hlspackager.akamaized.net"
+  ],
+  "LawCrime.us|SD": [
+    "a-cdn.klowdtv.com",
+    "d7fab335.wurl.com"
+  ],
+  "LegoChannel.us|SD": [
+    "dh18i7whff86v.cloudfront.net"
+  ],
+  "LifeTV.ee|SD": [
+    "lifetv.bitflip.ee"
+  ],
+  "LoneStar.us|Poland": [
+    "6b88cde9.wurl.com"
+  ],
+  "LovePets.ca|US": [
+    "amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv",
+    "rakutenaa-blueskyent-lovepetsemea-rakuten-ikc4q.amagi.tv",
+    "amg01576-blueskyeenterta-lovepetsemea-samsunguk-32fso.amagi.tv"
+  ],
+  "LoveThePlanet.es|EN": [
+    "amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv"
+  ],
+  "MBC4.ae|SD": [
+    "shd-gcp-live.edgenextcdn.net"
+  ],
+  "MBC5.ae|SD": [
+    "shd-gcp-live.edgenextcdn.net"
+  ],
+  "MBCDrama.ae|SD": [
+    "shd-gcp-live.edgenextcdn.net"
+  ],
+  "MBCDramaUSA.us|SD": [
+    "shd-gcp-live.edgenextcdn.net"
+  ],
+  "MBCMasrDrama.sa|SD": [
+    "shd-gcp-live.edgenextcdn.net"
+  ],
+  "MBCPersia.ae|SD": [
+    "shd-gcp-live.edgenextcdn.net"
+  ],
+  "MBCPlusDrama.sa|SD": [
+    "shd-gcp-live.edgenextcdn.net"
+  ],
+  "MHOneDilSe.in|SD": [
+    "streams.tangotv.in",
+    "mumt01.tangotv.in"
+  ],
+  "MHOneMovies.in|SD": [
+    "samitaorigin.tangotv.in"
+  ],
+  "MHZ.ca|SD": [
+    "mhz-samsung-linear-ca.samsung.wurl.tv"
+  ],
+  "MKSix.in|SD": [
+    "mumt06.tangotv.in",
+    "cdn.pishow.tv"
+  ],
+  "MMATVcom.ru|SD": [
+    "streams2.sofast.tv"
+  ],
+  "MadeInHollywood.us|SD": [
+    "connection3-ent-nz.samsung.wurl.tv"
+  ],
+  "MahaMovie.in|SD": [
+    "cdn.pishow.tv"
+  ],
+  "MahaPunjabi.in|SD": [
+    "cdn.pishow.tv"
+  ],
+  "MahaaMax.in|SD": [
+    "d1msejlow1t3l4.cloudfront.net",
+    "cdn.pishow.tv",
+    "samitaorigin.tangotv.in",
+    "mumbai-edge.smartplaytv.in"
+  ],
+  "MahuaPlay.in|SD": [
+    "cdn.ottlive.co.in"
+  ],
+  "ManaTserkovOnlayn.pt|SD": [
+    "w2.manasat.com"
+  ],
+  "ManoranjanGrand.in|SD": [
+    "streams.tangotv.in",
+    "mumt06.tangotv.in",
+    "cdn.pishow.tv"
+  ],
+  "ManoranjanMovies.in|SD": [
+    "mumt04.tangotv.in"
+  ],
+  "ManoranjanPrime.in|SD": [
+    "mumt06.tangotv.in",
+    "cdn.pishow.tv"
+  ],
+  "ManoranjanTV.in|SD": [
+    "cdn.pishow.tv",
+    "streams.tangotv.in"
+  ],
+  "Maraya.sa|HD": [
+    "shd-amg-fast.edgenextcdn.net"
+  ],
+  "MaverickBlackCinema.us|SD": [
+    "maverick-maverick-black-cinema-3-us.roku.wurl.tv",
+    "maverick-maverick-black-cinema-1-us.samsung.wurl.tv"
+  ],
+  "MazhavilManorama.in|HD": [
+    "mmtv-vglivessai.akamaized.net"
+  ],
+  "MazhavilManorama.in|SD": [
+    "yuppmedtaorire.akamaized.net",
+    "d3qs3d2rkhfqrt.cloudfront.net",
+    "samitaorigin.tangotv.in"
+  ],
+  "MeTVToons.us|SD": [
+    "sr-live-weigel1.akamaized.net"
+  ],
+  "MedTV.mt|SD": [
+    "med-tv-it.fast.rakuten.tv"
+  ],
+  "MetaFilmTV.ir|SD": [
+    "metafilmhls.wns.live"
+  ],
+  "MidpenMediaCenterChannel30.us|SD": [
+    "5c2974786200d.streamlock.net"
+  ],
+  "MidpenMediaCenterChannel75.us|SD": [
+    "5c2974786200d.streamlock.net"
+  ],
+  "MidsomerMurders.us|SD": [
+    "all3media-midsomer-1-us.xumo.wurl.tv",
+    "all3media-midsomer-1-us.roku.wurl.tv",
+    "all3media-midsomer-1-us.vizio.wurl.tv"
+  ],
   "Ministerstvoidey.ru|SD": [
     "live-minidey.cdnvideo.ru"
+  ],
+  "MoonbugKids.uk|SD": [
+    "dq2a9ghraf7sw.cloudfront.net",
+    "moonbug-rokuus.amagi.tv",
+    "mumbai-edge.smartplaytv.in"
   ],
   "Moskva24.ru|SD": [
     "stream.smotrim.ru",
@@ -79,14 +1002,270 @@
   "MoskvaDoveriye.ru|SD": [
     "stream.smotrim.ru"
   ],
+  "MoviePunjab.in|SD": [
+    "mumt01.tangotv.in",
+    "samitaorigin.tangotv.in"
+  ],
+  "MovieSphere.us|AU": [
+    "amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv"
+  ],
+  "MovieSphere.us|UK": [
+    "moviesphereuk-samsunguk.amagi.tv"
+  ],
+  "MovieSphere.us|US": [
+    "amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv"
+  ],
+  "MovieSphereGold.us|WFXT": [
+    "cdn-uw2-prod.tsv2.amagi.tv"
+  ],
+  "Movies.us|KPVMLD": [
+    "2-fss-2.streamhoster.com"
+  ],
+  "MoviesAction.sa|SD": [
+    "shd-amg-fast.edgenextcdn.net"
+  ],
+  "MoviesThriller.sa|SD": [
+    "shd-amg-fast.edgenextcdn.net"
+  ],
+  "MrBeanAnimated.uk|ES": [
+    "amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv"
+  ],
+  "MrBeanAnimated.uk|English": [
+    "amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv"
+  ],
+  "MrBeanAnimated.uk|FR": [
+    "amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv"
+  ],
+  "MrBeanAnimated.uk|IT": [
+    "amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv"
+  ],
+  "MrBeanLiveAction.uk|English": [
+    "amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv"
+  ],
+  "MyTimeMovieNetwork.br|SD": [
+    "appletree-mytime-samsungbrazil.amagi.tv"
+  ],
+  "MyTimeMovieNetwork.es|SD": [
+    "appletree-mytimespain-rakuten.amagi.tv"
+  ],
+  "MyTimeMovieNetwork.mx|SD": [
+    "appletree-mytime-samsungmexico.amagi.tv"
+  ],
+  "MyTimeMovieNetwork.uk|SD": [
+    "appletree-mytimeuk-rakuten.amagi.tv"
+  ],
+  "MyTimeMovieNetworkEast.us|SD": [
+    "mytime-tcl.amagi.tv",
+    "appletree-mytimeau-samsung.amagi.tv",
+    "mytimeuk-rakuten-samsung.amagi.tv"
+  ],
+  "MysteryScienceTheater3000.us|SD": [
+    "vizioaaaa-mst3k-vizio-eclzp.amagi.tv"
+  ],
+  "MysteryTV.us|UK": [
+    "amg00841-aenetworksukane-mysterytv-samsunguk-mggb7.amagi.tv",
+    "aenetworks-mysterytv-rakuten.amagi.tv"
+  ],
+  "Mythbusters.us|UK": [
+    "d1cgf0ptrv4t22.cloudfront.net",
+    "amg00627-amg00627c14-rakuten-uk-4802.playouts.now.amagi.tv"
+  ],
+  "NBCLXHome.us|HD": [
+    "dn7vkzd5khpp3.cloudfront.net"
+  ],
+  "NHKWorldJapan.jp|SD": [
+    "cdn.pishow.tv"
+  ],
+  "NHTamilGold.in|HD": [
+    "d3arbp6l7f096k.cloudfront.net"
+  ],
+  "NOST.us|SD": [
+    "a-cdn.klowdtv.com"
+  ],
+  "NTM.ru|SD": [
+    "live-ntm13.cdnvideo.ru"
+  ],
+  "NTS.ru|SD": [
+    "peqk71plnjy.a.trbcdn.net"
+  ],
+  "NVKSakha.ru|SD": [
+    "live-saha.cdnvideo.ru"
+  ],
+  "NammaBangalore.in|SD": [
+    "stream.ottlive.co.in"
+  ],
   "NashaTema.ru|SD": [
     "fonbet.mediacdn.ru"
+  ],
+  "NatureTime.ca|AU": [
+    "amg00090-blueantllc-lovenatureau-samsungnz-r3iaz.amagi.tv",
+    "amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv"
+  ],
+  "NatureTime.ca|ES": [
+    "amg00090-amgnaturetimeemea-rakuten.amagi.tv"
+  ],
+  "NatureTime.ca|France": [
+    "bamusa-naturetime-emea-fra-rakuten.amagi.tv"
+  ],
+  "Nepal1.in|SD": [
+    "d1msejlow1t3l4.cloudfront.net",
+    "mumt05.tangotv.in",
+    "cdn.pishow.tv"
+  ],
+  "Nigbati.ng|SD": [
+    "viewmedia7219.bozztv.com"
+  ],
+  "NikaTV.ru|SD": [
+    "live-nikatv.cdnvideo.ru"
+  ],
+  "NinjaKidzTV.us|SD": [
+    "d3868b4ny0rgdf.cloudfront.net",
+    "playworksdigital-ninjakidztv-1-us.vizio.wurl.tv",
+    "playworksdigital-ninjakidztv-1-us.xumo.wurl.tv"
+  ],
+  "NizhniyNovgorod24.ru|SD": [
+    "live-vestinn.cdnvideo.ru",
+    "live-gtrk.smotrim.ru"
+  ],
+  "Nosey.us|US": [
+    "amg00514-noseybaxterllc-nosey-cineverse-hvu5a.amagi.tv"
+  ],
+  "NuViewTV.za|SD": [
+    "viewmedia7219.bozztv.com"
+  ],
+  "OPA.cr|SD": [
+    "5f1af61612fb5.streamlock.net"
+  ],
+  "OTVPrim.ru|SD": [
+    "jz2lo90hnpy.a.trbcdn.net"
+  ],
+  "OdishaTV.in|SD": [
+    "streams.tangotv.in",
+    "cdn.pishow.tv"
+  ],
+  "OmideIranTV.us|SD": [
+    "oitnhls.wns.live"
+  ],
+  "OnPatrolLive.us|HD": [
+    "a-cdn.klowdtv.com"
+  ],
+  "OscarMoviesBhojpuri.in|SD": [
+    "cdn.pishow.tv",
+    "mumt05.tangotv.in"
   ],
   "OsetiyaIryston.ru|SD": [
     "osir.mediacdn.ru"
   ],
-  "OTVPrim.ru|SD": [
-    "jz2lo90hnpy.a.trbcdn.net"
+  "OuterSphere.us|SD": [
+    "d3o593mz1glx8d.cloudfront.net"
+  ],
+  "Outlaw.us|WGGSTV": [
+    "content.uplynk.com"
+  ],
+  "PBSAntiquesRoadshow.us|SD": [
+    "amg00953-pbsusa-antiroadshow-xumo-x6ud5.amagi.tv"
+  ],
+  "PTCPunjabi.in|HD": [
+    "d3qs3d2rkhfqrt.cloudfront.net"
+  ],
+  "PTCPunjabi.in|SD": [
+    "streams.tangotv.in",
+    "mumt04.tangotv.in",
+    "cdn.pishow.tv"
+  ],
+  "PTCPunjabiGold.in|SD": [
+    "d3qs3d2rkhfqrt.cloudfront.net",
+    "mumt04.tangotv.in",
+    "streams.tangotv.in"
+  ],
+  "PaciContemporaryChannel.it|SD": [
+    "5f22d76e220e1.streamlock.net"
+  ],
+  "PasandTV.in|SD": [
+    "d1msejlow1t3l4.cloudfront.net",
+    "mumt01.tangotv.in"
+  ],
+  "PearTV.in|SD": [
+    "mumt01.tangotv.in"
+  ],
+  "PeopleAreAwesome.us|Poland": [
+    "3ab76e42.wurl.com"
+  ],
+  "PeopleAreAwesome.us|SD": [
+    "jukin-peopleareawesome-2-in.samsung.wurl.tv",
+    "jukin-peopleareawesome-2-au.samsung.wurl.tv",
+    "jukin-peopleareawesome-2-ca.samsung.wurl.tv",
+    "jukin-peopleareawesome-2-mx.samsung.wurl.tv",
+    "jukin-peopleareawesome-2-se.samsung.wurl.tv",
+    "jukin-peopleareawesome-2-it.samsung.wurl.tv",
+    "jukin-peopleareawesome-2-fi.samsung.wurl.tv",
+    "jukin-peopleareawesome-2-no.samsung.wurl.tv",
+    "jukin-peopleareawesome-2-nl.samsung.wurl.tv",
+    "jukin-peopleareawesome-2-es.samsung.wurl.tv",
+    "jukin-peopleareawesome-2-dk.samsung.wurl.tv",
+    "mumbai-edge.smartplaytv.in"
+  ],
+  "PersianaCinema.fr|SD": [
+    "cinehls.persiana.live"
+  ],
+  "PersianaComedy.fr|SD": [
+    "comedyhls.persiana.live"
+  ],
+  "PersianaDocs.fr|HD": [
+    "scihls.persiana.live"
+  ],
+  "PersianaFamily.fr|SD": [
+    "familyhls.persiana.live"
+  ],
+  "PersianaIranian.fr|SD": [
+    "irhls.persiana.live"
+  ],
+  "PersianaJunior.fr|SD": [
+    "junhls.persiana.live"
+  ],
+  "PersianaKorea.fr|SD": [
+    "korhls.persiana.live"
+  ],
+  "PersianaPlus.fr|SD": [
+    "euhls.persiana.live"
+  ],
+  "PersianaSeries.fr|HD": [
+    "onehls.persiana.live"
+  ],
+  "PersianaTravel.fr|SD": [
+    "ptravelhls.persiana.live"
+  ],
+  "PersianaTurkiye.fr|SD": [
+    "turkhls.persiana.live"
+  ],
+  "PetClubTV.hk|SD": [
+    "cdn-apse1-prod.tsv2.amagi.tv",
+    "petclub-samsungaus.amagi.tv"
+  ],
+  "PetsTV.us|SD": [
+    "a-cdn.klowdtv.com"
+  ],
+  "Pitaara.in|SD": [
+    "vg-pitaaratvlive.akamaized.net",
+    "pitaara-lg.vgcdn.net",
+    "d3i5c1nmken8bh.cloudfront.net",
+    "d2lk5u59tns74c.cloudfront.net",
+    "mumt04.tangotv.in",
+    "streams.tangotv.in"
+  ],
+  "PitaaraComedy.in|SD": [
+    "janya-pitaaralive.akamaized.net",
+    "vg-pitaaratvyupp.akamaized.net",
+    "pitaara-lg.vgcdn.net",
+    "vglivessai.akamaized.net"
+  ],
+  "PolimerTV.in|SD": [
+    "cdn.pishow.tv",
+    "mumt04.tangotv.in"
+  ],
+  "Portlandia.us|SD": [
+    "amc-portlandia-1-us.xumo.wurl.tv",
+    "amc-portlandia-1-us.vizio.wurl.tv"
   ],
   "Prima.ru|SD": [
     "tele2dvrnat01-02.cdnvideo.ru"
@@ -97,30 +1276,678 @@
   "Prodvizhenie.ru|SD": [
     "streaming.astrakhan.ru"
   ],
-  "RadostMoya.ru|SD": [
-    "radm.mediacdn.ru",
-    "radm.mediacdn.ru"
+  "PublicMovies.in|SD": [
+    "mumt04.tangotv.in"
+  ],
+  "PulariTV.in|SD": [
+    "mumbai-edge.smartplaytv.in"
+  ],
+  "PunjabPlus.in|SD": [
+    "punjabplustv.akamaized.net"
+  ],
+  "PunjabiShorts.in|SD": [
+    "vglivessai.akamaized.net",
+    "punjabishorts.akamaized.net",
+    "gtc.ottlive.co.in"
+  ],
+  "PunjabiTV.in|SD": [
+    "samitaorigin.tangotv.in"
+  ],
+  "QTV.in|SD": [
+    "mumt05.tangotv.in",
+    "samitaorigin.tangotv.in"
   ],
   "RBKTV.ru|SD": [
     "online-video.rbc.ru"
   ],
+  "RCNMas.co|SD": [
+    "rcntv-rcnmas-1-us.roku.wurl.tv",
+    "rcntv-rcnmas-1-us.plex.wurl.tv"
+  ],
+  "RMCLife.fr|SD": [
+    "d3dcdjv6dx07iz.cloudfront.net"
+  ],
+  "RT.ru|HD": [
+    "wisewatchoott.wiseplayout.com"
+  ],
+  "RT.ru|SD": [
+    "rt-glb.rttv.com"
+  ],
+  "RTBalkan.ru|SD": [
+    "rt-srb.rttv.com"
+  ],
+  "RTDocumentary.ru|Russian": [
+    "rt-doc.rttv.com"
+  ],
+  "RTViUS.us|SD": [
+    "amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv"
+  ],
+  "RadostMoya.ru|SD": [
+    "radm.mediacdn.ru",
+    "radm.mediacdn.ru"
+  ],
+  "RakutenViki.us|Poland": [
+    "fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com"
+  ],
+  "RealityChannel.il|SD": [
+    "d2dffl3588mvfk.cloudfront.net"
+  ],
+  "Reelz.us|SD": [
+    "a-cdn.klowdtv.com"
+  ],
+  "ReelzFamousInfamous.us|HD": [
+    "a-cdn.klowdtv.com"
+  ],
+  "RightNowTV.us|SD": [
+    "2-fss-1.streamhoster.com",
+    "a-cdn.klowdtv.com"
+  ],
+  "RikaTV.kz|SD": [
+    "live-rikatv.cdnvideo.ru"
+  ],
+  "Roar.us|KOKITV": [
+    "cdn-uw2-prod.tsv2.amagi.tv"
+  ],
+  "Roar.us|WTVF": [
+    "amg01438-amg01438c25-vizio-us-10911.playouts.now.amagi.tv"
+  ],
+  "RupasiBangla.in|SD": [
+    "da86m1sqpm3o0.cloudfront.net",
+    "mumt05.tangotv.in",
+    "cdn.pishow.tv"
+  ],
   "Russia1.ru|HD": [
     "live.smotrim.ru",
-    "stream.smotrim.ru"
+    "stream.smotrim.ru",
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-HO3gcQAHbok": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-HO4y0CelYt0": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-abakan": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-anadyr": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-arhangelsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-astrahan": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-barnaul": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-belgorod": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-blagoveshensk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-bryansk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-cheboksar": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-chelyabinsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-cherkessk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-chita": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-ekaterinburg": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-elista": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-gornoaltaysk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-grozniy": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-habarovsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-hantimansisk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-igevsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-irkutsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-ivanovo": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-kaliningrad": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-kaluga": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-kazan": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-kemerovo": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-kirov": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-kisil": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-kostroma": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-krasnodar": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-krasnoyarsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-kurgan": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-kursk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-lipetsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-magadan": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-mahachkala": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-maykop": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-murmansk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-nalchik": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-nazran": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-nigniynovgorod": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-novosibirsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-omsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-orel": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-orenburg": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-penza": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-perm": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-petropavlosk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-petrozavodsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-pskov": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-rostovdon": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-ryazan": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-salehad": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-samara": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-saransk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-saratov": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-siktivkar": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-simferopol": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-smolensk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-sochi": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-spb": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-stavropol": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-tambov": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-tomsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-tula": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-tumen": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-tver": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-ufa": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-ugnosahalinsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-ulanude": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-ulyanovsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-velikiy-novgorod": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-vladikavkaz": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-vladimir": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-vladivostok": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-vologda": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-voroneg": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-yakutsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-yaroslavl": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia1.ru|Region-yoshkar-ola": [
+    "live-gtrk.smotrim.ru"
   ],
   "Russia24.ru|HD": [
     "live.smotrim.ru",
     "live.smotrim.ru",
+    "stream.smotrim.ru",
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-abakan": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-anadyr": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-arhangelsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-astrahan": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-barnaul": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-belgorod": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-birobidgan": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-blagoveshensk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-bryansk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-cheboksar": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-chelyabinsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-cherkessk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-chita": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-ekaterinburg": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-elista": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-gornoaltaysk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-grozniy": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-habarovsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-hantimansisk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-igevsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-irkutsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-ivanovo": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-kaliningrad": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-kaluga": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-kazan": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-kemerovo": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-kirov": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-kisil": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-kostroma": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-krasnodar": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-krasnoyarsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-kurgan": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-kursk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-lipetsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-magadan": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-mahachkala": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-maykop": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-murmansk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-nalchik": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-nazran": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-nigniynovgorod": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-novosibirsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-omsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-orel": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-orenburg": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-penza": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-perm": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-petropavlosk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-petrozavodsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-pskov": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-rostovdon": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-ryazan": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-salehad": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-samara": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-saransk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-saratov": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-siktivkar": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-simferopol": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-smolensk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-sochi": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-spb": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-stavropol": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-tambov": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-tomsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-tula": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-tumen": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-tver": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-ufa": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-ugnosahalinsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-ulanude": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-ulyanovsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-velikiy-novgorod": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-vladikavkaz": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-vladimir": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-vladivostok": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-volgograd": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-vologda": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-voroneg": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-yakutsk": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-yaroslavl": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|Region-yoshkar-ola": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Russia24.ru|SD": [
     "stream.smotrim.ru"
+  ],
+  "RyanandFriends.us|SD": [
+    "ryanandfriends-samsungau.amagi.tv",
+    "cdn-apse1-prod.tsv2.amagi.tv"
+  ],
+  "SL1.ir|SD": [
+    "slonehls.wns.live"
+  ],
+  "SL2.ir|SD": [
+    "sltwohls.wns.live"
+  ],
+  "SNLVault.us|SD": [
+    "d4whmvwm0rdvi.cloudfront.net"
+  ],
+  "STV.by|HD": [
+    "ctv.dc.beltelecom.by"
+  ],
+  "SafariTV.in|SD": [
+    "mumt04.tangotv.in"
+  ],
+  "Salto1.nl|SD": [
+    "d11lnfpmek70tc.cloudfront.net"
+  ],
+  "Salto2.nl|SD": [
+    "d11lnfpmek70tc.cloudfront.net"
   ],
   "Salyam.ru|SD": [
     "bsttv.bonus-tv.ru"
   ],
+  "Samara24.ru|SD": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "SanaTV.in|SD": [
+    "vglivessai.akamaized.net"
+  ],
   "SanktPeterburg.ru|HD": [
     "stream.smotrim.ru"
   ],
+  "SanskarTV.in|SD": [
+    "d26idhjf0y1p2g.cloudfront.net",
+    "d2lk5u59tns74c.cloudfront.net"
+  ],
+  "SaudiThaqafiyaTV.sa|SD": [
+    "shd-gcp-live.edgenextcdn.net"
+  ],
+  "ScaresbyShudder.us|SD": [
+    "amc-scaresbyshudder-1-us.vizio.wurl.tv",
+    "d3pxo1qcgzxtxs.cloudfront.net",
+    "aka-live1050.delivery.roku.com"
+  ],
+  "ScreamIN.fr|SD": [
+    "rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv"
+  ],
   "Sever.ru|SD": [
     "2vko9pchwon.a.trbcdn.net"
+  ],
+  "Shabakeh7.us|SD": [
+    "sh7hls.wns.live"
+  ],
+  "ShemarooJosh.in|SD": [
+    "cdn.pishow.tv",
+    "mumt04.tangotv.in"
+  ],
+  "ShemarooTV.in|SD": [
+    "streams.tangotv.in",
+    "cdn.pishow.tv",
+    "mumt06.tangotv.in"
+  ],
+  "ShemarooUmang.in|SD": [
+    "mumt04.tangotv.in",
+    "streams.tangotv.in"
+  ],
+  "ShubhCinemaTV.in|SD": [
+    "d393sxaxig6bax.cloudfront.net",
+    "samitaorigin.tangotv.in"
+  ],
+  "Sibir24.ru|KYA": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Sibir24.ru|NVS": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "SilkWay.kz|SD": [
+    "hlspackager.akamaized.net"
+  ],
+  "SiriKannada.in|SD": [
+    "samitaorigin.tangotv.in"
+  ],
+  "SkwadPlay.us|SD": [
+    "stream-us-east-1.getpublica.com"
+  ],
+  "SmileTV.ru|SD": [
+    "5d23269b3ec0c.streamlock.net"
   ],
   "Smotrim100Detskoe.ru|SD": [
     "stream.smotrim.ru",
@@ -131,9 +1958,6 @@
     "stream.smotrim.ru"
   ],
   "Smotrim100Gorkogo.ru|SD": [
-    "stream.smotrim.ru"
-  ],
-  "Smotrim100k1.ru|SD": [
     "stream.smotrim.ru"
   ],
   "Smotrim100Klassika.ru|SD": [
@@ -158,11 +1982,48 @@
   "Smotrim100Talkshow.ru|SD": [
     "stream.smotrim.ru"
   ],
+  "Smotrim100k1.ru|SD": [
+    "stream.smotrim.ru"
+  ],
   "SmotrimChestnyyDetektiv.ru|SD": [
     "live-vgtrksmotrim.cdnvideo.ru"
   ],
+  "SmurfTV.us|SD": [
+    "stream.ads.ottera.tv"
+  ],
   "Solnce.ru|SD": [
     "tv.mediacdn.ru"
+  ],
+  "SonarBangla.in|SD": [
+    "samitaorigin.tangotv.in"
+  ],
+  "SoneriCinema.in|SD": [
+    "samitaorigin.tangotv.in"
+  ],
+  "SonicTV.us|SD": [
+    "stream-us-east-1.getpublica.com"
+  ],
+  "SonyMovies.us|SD": [
+    "a-cdn.klowdtv.com"
+  ],
+  "SonyOneBlacklist.fr|HD": [
+    "06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com",
+    "d1x87j1jmcypab.cloudfront.net"
+  ],
+  "SonyOneFavoris.fr|HD": [
+    "49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com",
+    "d21fkiqbljd83t.cloudfront.net"
+  ],
+  "SonyOneHitsAction.fr|HD": [
+    "d1tvu4639eiqii.cloudfront.net",
+    "5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com"
+  ],
+  "SonyOneHitsComedie.fr|HD": [
+    "d3nvxupr08boay.cloudfront.net",
+    "7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com"
+  ],
+  "SouthStation.in|HD": [
+    "cc-yw7ztecy8do3q.akamaized.net"
   ],
   "Soyuz.ru|SD": [
     "hls-tvsoyuz.cdnvideo.ru"
@@ -173,14 +2034,162 @@
   "Spas.ru|SD": [
     "tvspas.mediacdn.ru"
   ],
+  "Spondon.in|SD": [
+    "indianews-yupptv.vgcdn.net",
+    "vglivessai.akamaized.net",
+    "stream.ottlive.co.in",
+    "mumt05.tangotv.in"
+  ],
+  "StarJalsha.in|HD": [
+    "da86m1sqpm3o0.cloudfront.net"
+  ],
+  "StarMaa.in|HD": [
+    "da86m1sqpm3o0.cloudfront.net"
+  ],
+  "StarMaaMovies.in|HD": [
+    "da86m1sqpm3o0.cloudfront.net"
+  ],
+  "StarPlus.uk|SD": [
+    "d1rc86nwwc9fag.cloudfront.net"
+  ],
+  "StarPravah.in|HD": [
+    "da86m1sqpm3o0.cloudfront.net"
+  ],
+  "StarVijay.in|UK": [
+    "da86m1sqpm3o0.cloudfront.net"
+  ],
+  "StoriesbyAMC.us|SD": [
+    "amc-amcpresents-1-us.xumo.wurl.tv"
+  ],
+  "StudioOnePlus.in|SD": [
+    "d2gvyg6lvauoko.cloudfront.net",
+    "mumt04.tangotv.in",
+    "cdn.pishow.tv"
+  ],
+  "StudioYuva.in|SD": [
+    "d2gvyg6lvauoko.cloudfront.net",
+    "mumt01.tangotv.in"
+  ],
   "Subbota.ru|SD": [
     "bl.rutube.ru"
+  ],
+  "SubinTV.in|SD": [
+    "stream.ottlive.co.in"
+  ],
+  "SunSurya.in|HD": [
+    "d3dt6rg724ecr3.cloudfront.net"
+  ],
+  "SuperSimpleSongs.us|SD": [
+    "janson-supersimplesongs-1-us.roku.wurl.tv"
+  ],
+  "SuperTV.it|SD": [
+    "59d7d6f47d7fc.streamlock.net"
+  ],
+  "SuperToons.bg|SD": [
+    "d3bxvshzgfq6in.cloudfront.net"
   ],
   "Surgut24.ru|SD": [
     "sitv.ru"
   ],
+  "SuriyaTV.in|SD": [
+    "stream.ottlive.co.in"
+  ],
+  "Survivor.us|SD": [
+    "amg00627-banijaygroup-surviour-uk-samsunguk-uyz22.amagi.tv"
+  ],
   "SvoyoTV.ru|SD": [
     "svoetv.mediacdn.ru"
+  ],
+  "SwastikStories.in|SD": [
+    "amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv"
+  ],
+  "TGJunior.us|SD": [
+    "d3i6upqaqzosi1.cloudfront.net"
+  ],
+  "TNT.ru|SD": [
+    "streaming.televizor-24-tochka.ru",
+    "streaming.thestream.cyou"
+  ],
+  "TNVPlanet.ru|SD": [
+    "planeta.mediacdn.ru"
+  ],
+  "TNVTatarstan.ru|SD": [
+    "user91229.clients-cdnnow.ru"
+  ],
+  "TVBRICSRussian.ru|SD": [
+    "rusbrics.mediacdn.ru"
+  ],
+  "TVCentr.ru|SD": [
+    "tvc-hls.cdnvideo.ru"
+  ],
+  "TVFamilia.ve|SD": [
+    "59d39900ebfb8.streamlock.net"
+  ],
+  "TVITN.ir|SD": [
+    "itnhls.wns.live"
+  ],
+  "TVManaRusskiy.pt|SD": [
+    "w1.manasat.com"
+  ],
+  "TVOKids.ca|SD": [
+    "fastly.live.brightcove.com"
+  ],
+  "TVSCipherNetwork.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSClassicMovies.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSComedyNetwork.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSDriveInMovie.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSFamilyChannel.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSFlashbackNetwork.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSHiTops.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSHollywoodHistory.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSMainstreet.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSNostalgia.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSNostalgiaMovies.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSPetParadeNetwork.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSPinballNetwork.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSQuizShowNetwork.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSTalkNetwork.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSTallyHo.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSTavern.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSVintageNetwork.us|SD": [
+    "rpn.bozztv.com"
+  ],
+  "TVSWesternMovie.us|SD": [
+    "rpn.bozztv.com"
   ],
   "Tamyr.ru|SD": [
     "bstonline.mediacdn.ru",
@@ -189,32 +2198,254 @@
   "TelekanalKrasnodar.ru|HD": [
     "live-tvkrasnodar.cdnvideo.ru"
   ],
-  "TNVPlanet.ru|SD": [
-    "planeta.mediacdn.ru"
+  "Teletubbies.uk|SD": [
+    "dv8lsrd8fecw9.cloudfront.net",
+    "dy9gbyiaxw0rb.cloudfront.net"
+  ],
+  "Telplus.ru|SD": [
+    "streaming.astrakhan.ru"
+  ],
+  "TeluguOne.in|HD": [
+    "teluguone-yupptv.vgcdn.net",
+    "vglivessai.akamaized.net"
+  ],
+  "TerraMaterWILD.de|German": [
+    "53ff3982.wurl.com"
+  ],
+  "ThalaaTV.in|HD": [
+    "streams2.sofast.tv"
+  ],
+  "TheCarolBurnettShow.us|SD": [
+    "vizioaaaa-carol-burnett-vizio-xam92.amagi.tv"
+  ],
+  "TheExplorers.ru|SD": [
+    "sofast-yupptv.vgcdn.net"
+  ],
+  "TheGrahamNortonShow.uk|SD": [
+    "amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv"
+  ],
+  "TheJungleBook.in|SD": [
+    "cc-4bhi5osabejc9.akamaized.net"
+  ],
+  "TheLoop.us|SD": [
+    "tgn.bozztv.com"
+  ],
+  "TheMovieClub.in|HD": [
+    "mumbai-edge.smartplaytv.in"
+  ],
+  "TheMovieClub.in|Plus2": [
+    "d3gnyty2vddhsg.cloudfront.net"
+  ],
+  "ThePetCollective.us|Australia": [
+    "the-pet-collective-international-au.samsung.wurl.tv"
+  ],
+  "ThePetCollective.us|India": [
+    "the-pet-collective-international-in.samsung.wurl.tv"
+  ],
+  "ThePetCollective.us|Italy": [
+    "the-pet-collective-international-it.samsung.wurl.tv"
+  ],
+  "ThePetCollective.us|Mexico": [
+    "the-pet-collective-international-mx.samsung.wurl.tv"
+  ],
+  "ThePetCollective.us|Poland": [
+    "6ec8627d.wurl.com"
+  ],
+  "ThePetCollective.us|Spain": [
+    "the-pet-collective-international-es.samsung.wurl.tv"
+  ],
+  "ThePetCollective.us|Sweden": [
+    "the-pet-collective-international-se.samsung.wurl.tv"
+  ],
+  "ThePetCollective.us|UK": [
+    "the-pet-collective-international-gb.samsung.wurl.tv"
+  ],
+  "ThePetCollective.us|US": [
+    "8bcca9f4.wurl.com",
+    "the-pet-collective-international-nl.samsung.wurl.tv",
+    "the-pet-collective-international-dk.samsung.wurl.tv",
+    "the-pet-collective-international-fi.samsung.wurl.tv",
+    "the-pet-collective-international-no.samsung.wurl.tv"
+  ],
+  "TheWalkingDeadUniverse.us|SD": [
+    "amc-twdfanexperience-1-us.xumo.wurl.tv",
+    "amc-twdfanexperience-1-us.vizio.wurl.tv"
+  ],
+  "ThisOldHouse.us|SD": [
+    "thisoldhouse-2-us.roku.wurl.tv"
+  ],
+  "TinTV.us|SD": [
+    "tulixcdn.akamaized.net"
+  ],
+  "TinyHouseNation.us|SD": [
+    "adf47c43.wurl.com",
+    "42bea5f2.wurl.com"
+  ],
+  "TinyPop.uk|SD": [
+    "amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv",
+    "amg01753-narrativeentert-tinypop-samsunguk-hvvb7.amagi.tv"
+  ],
+  "TodoNovelas.es|SD": [
+    "dtsszjrztq9ti.cloudfront.net"
   ],
   "Tolk.ru|HD": [
     "live-tolknews.cdnvideo.ru"
   ],
-  "TVBRICSRussian.ru|SD": [
-    "rusbrics.mediacdn.ru"
+  "TollyTV.in|HD": [
+    "streams2.sofast.tv"
   ],
-  "TVCentr.ru|SD": [
-    "tvc-hls.cdnvideo.ru"
+  "ToonGoggles.us|SD": [
+    "d1eg24xrsfr6kv.cloudfront.net",
+    "stream-us-east-1.getpublica.com",
+    "stream.ads.ottera.tv"
+  ],
+  "TopGear.uk|SD": [
+    "amg00793-amg00793c5-vizio-us-2666.playouts.now.amagi.tv"
+  ],
+  "TrueCrime.uk|SD": [
+    "b6cca454.wurl.com"
+  ],
+  "Turkmenistan.tm|SD": [
+    "alpha.tv.online.tm"
   ],
   "U.ru|SD": [
     "bl.rutube.ru"
   ],
+  "UAATV.mx|SD": [
+    "5fe2654d6127d.streamlock.net"
+  ],
   "UgraTV.ru|SD": [
     "live-ugratv.cdnvideo.ru"
+  ],
+  "UndercoverBossGlobal.us|UK": [
+    "all3media-international-undercoverboss-1-au.samsung.wurl.tv",
+    "all3media-international-undercoverboss-1-nz.samsung.wurl.tv"
+  ],
+  "Unidentified.us|SD": [
+    "d3ify425qsio2d.cloudfront.net"
+  ],
+  "UniqueTV.in|SD": [
+    "mumt05.tangotv.in"
+  ],
+  "UnsolvedMysteries.us|US": [
+    "d31z96rdrmwfsp.cloudfront.net"
+  ],
+  "Ural24.ru|SD": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "VICETV.us|SD": [
+    "vicetv-vicefast1-firetv.amagi.tv"
+  ],
+  "VacationChannel.il|SD": [
+    "d1yd8hohnldm33.cloudfront.net"
+  ],
+  "VanithaTV.in|SD": [
+    "cdn.pishow.tv",
+    "mumt01.tangotv.in"
+  ],
+  "VasanthTV.in|SD": [
+    "mumt04.tangotv.in"
+  ],
+  "VendharTV.in|SD": [
+    "mumt04.tangotv.in",
+    "cdn.pishow.tv"
+  ],
+  "VestiFM.ru|HD": [
+    "stream.smotrim.ru"
+  ],
+  "Vitebsk.by|SD": [
+    "live.dc.beltelecom.by"
   ],
   "VmesteRF.ru|SD": [
     "qcpdqumitwf.a.trbcdn.net"
   ],
+  "Volgograd24.ru|SD": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "Vostok24.ru|SD": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "WDR1Live.de|SD": [
+    "wdrfsww247.akamaized.net",
+    "wdrfs247.akamaized.net"
+  ],
+  "WatchitKID.us|SD": [
+    "stream-us-east-1.getpublica.com"
+  ],
+  "WatchitScream.us|SD": [
+    "stream-us-east-1.getpublica.com"
+  ],
+  "WaterBear.ch|SD": [
+    "amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv"
+  ],
+  "WildEarth.za|SD": [
+    "cdn-ue1-prod.tsv2.amagi.tv",
+    "wildearth-xumo.amagi.tv",
+    "dqga3jatxofgx.cloudfront.net",
+    "wildearth-ono.amagi.tv"
+  ],
+  "WipeoutXtra.us|SD": [
+    "d36nnn435goed2.cloudfront.net",
+    "amg00627-banijaygroup-wipeoutxtranz-samsungnz-j1dyx.amagi.tv",
+    "amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv"
+  ],
+  "WuTangCollection.us|SD": [
+    "dbrb49pjoymg4.cloudfront.net"
+  ],
+  "XploreTV.us|SD": [
+    "cdn-uw2-prod.tsv2.amagi.tv",
+    "xplore-vizio.amagi.tv",
+    "amg00111-hearstmediaprod-xploreintlse-samsungse-lvo6s.amagi.tv"
+  ],
+  "YTATV.us|SD": [
+    "stream-us-east-1.getpublica.com"
+  ],
   "YaPervyy.ru|HD": [
     "yaroslavl.mediacdn.ru"
   ],
-  "TNT.ru|SD": [
-    "streaming.televizor-24-tochka.ru",
-    "streaming.thestream.cyou"
+  "YoungHollywood.us|SD": [
+    "younghollywood-rakuten-samsung.amagi.tv",
+    "younghollywood-tcl.amagi.tv",
+    "younghollywood-vizio.amagi.tv"
+  ],
+  "YuGiOh.us|SD": [
+    "amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv"
+  ],
+  "YuGiOhenespanol.us|SD": [
+    "amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv"
+  ],
+  "ZNation.us|SD": [
+    "d39g1vxj2ef6in.cloudfront.net"
+  ],
+  "Zapad24.ru|SD": [
+    "live-gtrk.smotrim.ru"
+  ],
+  "ZeeKannada.in|HD": [
+    "yuppnimresmum.akamaized.net"
+  ],
+  "ZeeOne.uk|French": [
+    "7689426c.wurl.com"
+  ],
+  "ZeeOne.uk|German": [
+    "e4955b54.wurl.com"
+  ],
+  "Zingabad.in|SD": [
+    "stream.ottlive.co.in"
+  ],
+  "ZooMoo.sg|SD": [
+    "zoomoo-samsungau.amagi.tv",
+    "cdn-apse1-prod.tsv2.amagi.tv",
+    "amg01553-blueantmediaasi-zoomoonz-samsungnz-rdufn.amagi.tv"
+  ],
+  "apartTV.lu|SD": [
+    "2-fss-2.streamhoster.com"
+  ],
+  "ducktv.sk|SD": [
+    "stream.ads.ottera.tv",
+    "d6lk10bkdgfae.cloudfront.net"
+  ],
+  "wedotvBigStories.ch|INT": [
+    "a-cdn.klowdtv.com",
+    "amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv"
   ]
 }

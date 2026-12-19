@@ -2,7 +2,7 @@ import Foundation
 
 let groups = [
   "Все", "Избранное", "Недавние", "Россия", "Новости", "Кино", "Спорт", "Детям", "Знания", "Общие",
-  "Развлечения", "Религия", "Другие",
+  "Развлечения", "Религия", "Другие", "На русском", "Кино на русском", "Регионы",
 ]
 private let first = [
   "Russia1.ru|HD", "TNT.ru|Live", "NTV.ru|HD", "Russia24.ru|HD", "Carousel.ru|SD", "RussiaK.ru|HD",
@@ -16,12 +16,14 @@ struct Channel: Codable, Identifiable, Hashable {
   var station: String { String(id.prefix(while: { $0 != "|" })) }
   var isTNT: Bool { id == "TNT.ru|Live" }
   var hasProvider: Bool { station == "SolovyovLive.ru" || station == "VitalDrive.ru" }
-  var guideID: Int? { id.contains("|Plus") ? nil : Directory.metadata[station]?.epg }
+  var regional: Bool { id.contains("|Region-") }
+  var russian: Bool { regional || Directory.metadata[station]?.russian?.contains(id) == true }
+  var guideID: Int? { regional || id.contains("|Plus") ? nil : Directory.metadata[station]?.epg }
   var logo: URL? { Directory.metadata[station]?.logo.flatMap(URL.init(string:)) }
   var region: String {
     Locale(identifier: "ru_RU").localizedString(forRegionCode: country) ?? country
   }
-  var rank: Int { first.firstIndex(of: id) ?? (country == "RU" ? 30 : 40) }
+  var rank: Int { first.firstIndex(of: id) ?? (regional ? 50 : country == "RU" ? 30 : 40) }
   var group: Int {
     switch genre {
     case "news", "business", "weather": return 4
@@ -42,6 +44,7 @@ enum Directory {
     let epg: Int?
     let logo: String?
     let dark: Bool?
+    let russian: [String]?
   }
   static func resource<T: Decodable>(_ file: String) -> [String: T] {
     guard
@@ -67,7 +70,7 @@ enum Directory {
   }
   static var cache: URL {
     FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0].appendingPathComponent(
-      "catalog-v5.json")
+      "catalog-v6.json")
   }
   static func sorted(_ data: [Channel]) -> [Channel] {
     data.sorted { ($0.rank, $0.name.lowercased()) < ($1.rank, $1.name.lowercased()) }
@@ -110,7 +113,14 @@ enum Directory {
       let site = URL(string: a.website ?? "")?.host?.lowercased() ?? ""
       let domain = site.hasPrefix("www.") ? String(site.dropFirst(4)) : site
 
-      let id = key + "|" + (s.feed ?? "")
+      var id = key + "|" + (s.feed ?? "")
+      if ["Russia1.ru", "Russia24.ru"].contains(key), host == "live-gtrk.smotrim.ru",
+        s.feed == "SD" || s.feed == "HD"
+      {
+        let parts = u.pathComponents
+        guard parts.count >= 4, parts[1] == "vgtrk" else { continue }
+        id = key + "|" + (parts[2] == "0" ? "HD" : "Region-" + parts[2])
+      }
       guard
         (domain.contains(".") && (host == domain || host.hasSuffix("." + domain)))
           || allowed[id]?.contains(host) == true
@@ -120,8 +130,11 @@ enum Directory {
         if a.country == "RU", let local = a.alt_names.first, title.hasPrefix(a.name) {
           title = local + title.dropFirst(a.name.count)
         }
+        let movie = a.categories.first { ["movies", "series", "classic", "comedy"].contains($0) }
+        let genre =
+          key == "Smotrim100Serial.ru" ? "series" : (movie ?? a.categories.first ?? "other")
         result[id] = Channel(
-          id: id, name: title, country: a.country, genre: a.categories.first ?? "other", urls: [])
+          id: id, name: title, country: a.country, genre: genre, urls: [])
       }
       if result[id]?.urls.contains(s.url) == false { result[id]?.urls.append(s.url) }
     }

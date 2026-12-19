@@ -15,25 +15,41 @@ import Foundation
     }
     var health = previous?.health ?? Availability()
     let event = ProcessInfo.processInfo.environment["GITHUB_EVENT_NAME"]
-    health.reconcile(previous?.channels ?? [], masked, force: event == "push" || event == "workflow_dispatch")
-    var state = MonitorSnapshot(channels: channels, health: health,
+    health.reconcile(
+      previous?.channels ?? [], masked, force: event == "push" || event == "workflow_dispatch")
+    var state = MonitorSnapshot(
+      channels: channels, health: health,
       catalogTime: MonitorSnapshot.now, checks: previous?.checks ?? 0)
     // Bound each run and prioritize previously untested or overdue feeds.
     let start = Date()
     let before = state.checks
-    var queue = state.health.batch(state.channels, at: MonitorSnapshot.now, limit: state.channels.count)
-    while !queue.isEmpty && Date().timeIntervalSince(start) < 1080 {
-      let batch = Array(queue.prefix(16))
-      queue.removeFirst(batch.count)
-      let results = await HLSCheck.check(batch)
-      guard !results.isEmpty else { throw URLError(.notConnectedToInternet) }
-      for (id, index) in results {
-        state.health.mark(id, working: index == -2 ? nil : index, at: MonitorSnapshot.now)
+    let smoke = ProcessInfo.processInfo.environment["VOLNA_SMOKE"] == "1"
+    let due = health.batch(channels, at: MonitorSnapshot.now, limit: channels.count)
+    // Keep a bounded number of probes in flight instead of waiting for the slowest
+    // member of each batch. Preserve overdue priority on scheduled runs.
+    var pending = (event == "push" || event == "workflow_dispatch" ? due.shuffled() : due)
+      .prefix(smoke ? 16 : due.count).makeIterator()
+    try await withThrowingTaskGroup(of: (String, Int?).self) { group in
+      func submit(_ channel: Channel) {
+        group.addTask { (channel.id, await HLSCheck.working(channel)) }
       }
-      state.checks += results.count
-      print("Checked \(state.checks-before), remaining \(queue.count)")
-      if ProcessInfo.processInfo.environment["VOLNA_SMOKE"] == "1" { break }
+      var failures = 0
+      for _ in 0..<12 { if let channel = pending.next() { submit(channel) } }
+      while let (id, index) = try await group.next() {
+        failures = index == nil ? failures + 1 : 0
+        if failures >= 12 {
+          guard await HLSCheck.online() else { throw URLError(.notConnectedToInternet) }
+          failures = 0
+        }
+        state.health.mark(id, working: index, at: MonitorSnapshot.now)
+        state.checks += 1
+        if (state.checks - before) % 100 == 0 { print("Checked \(state.checks-before)") }
+        if Date().timeIntervalSince(start) < 1080, let channel = pending.next() {
+          submit(channel)
+        }
+      }
     }
+    print("Checked \(state.checks-before) of \(due.count) due")
     guard state.checks > 0 else { throw URLError(.cannotLoadFromNetwork) }
     state.channels = masked
     try state.store(file)
