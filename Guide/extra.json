@@ -226,5 +226,690 @@
     "urls": [
       "https://vod.tuva.ru/friday/index.m3u8"
     ]
+  },
+  "Film-eshe-svaty.ru|SD": {
+    "id": "Film-eshe-svaty.ru|SD",
+    "name": "ANTENNA Сваты",
+    "country": "RU",
+    "genre": "series",
+    "urls": [
+      "https://live.antenna-tv.com/eshe-svaty/index.m3u8"
+    ]
+  },
+  "Film-novogodnee.ru|SD": {
+    "id": "Film-novogodnee.ru|SD",
+    "name": "ANTENNA Новогоднее",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/novogodnee/index.m3u8"
+    ]
+  },
+  "Film-ogrableniya.ru|SD": {
+    "id": "Film-ogrableniya.ru|SD",
+    "name": "ANTENNA Ограбления",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/ogrableniya/index.m3u8"
+    ]
+  },
+  "Film-podrostki.ru|SD": {
+    "id": "Film-podrostki.ru|SD",
+    "name": "ANTENNA Подростковое",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/podrostki/index.m3u8"
+    ]
+  },
+  "Film-retro-fantastika.ru|SD": {
+    "id": "Film-retro-fantastika.ru|SD",
+    "name": "ANTENNA Ретро-фантастика",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/retro-fantastika/index.m3u8"
+    ]
+  },
+  "Film-retro-kino.ru|SD": {
+    "id": "Film-retro-kino.ru|SD",
+    "name": "ANTENNA Ретро",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/retro-kino/index.m3u8"
+    ]
+  },
+  "Film-romkom.ru|SD": {
+    "id": "Film-romkom.ru|SD",
+    "name": "ANTENNA Романтические комедии",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/romkom/index.m3u8"
+    ]
+  },
+  "Film-semeynye-komedii.ru|SD": {
+    "id": "Film-semeynye-komedii.ru|SD",
+    "name": "ANTENNA Семейные комедии",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/semeynye-komedii/index.m3u8"
+    ]
+  },
+  "Film-shpionskoe.ru|SD": {
+    "id": "Film-shpionskoe.ru|SD",
+    "name": "ANTENNA Шпионское",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/shpionskoe/index.m3u8"
+    ]
+  },
+  "Film-skandinavskoe.ru|SD": {
+    "id": "Film-skandinavskoe.ru|SD",
+    "name": "ANTENNA Скандинавское",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/skandinavskoe/index.m3u8"
+    ]
+  },
+  "Film-skazki.ru|SD": {
+    "id": "Film-skazki.ru|SD",
+    "name": "ANTENNA Сказки",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/skazki/index.m3u8"
+    ]
+  },
+  "Film-rossiyskoe.ru|SD": {
+    "id": "Film-rossiyskoe.ru|SD",
+    "name": "ANTENNA Российское",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/rossiyskoe/index.m3u8"
+    ]
+  },
+  "Film-russkie-komedii.ru|SD": {
+    "id": "Film-russkie-komedii.ru|SD",
+    "name": "ANTENNA Российские комедии",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/russkie-komedii/index.m3u8"
+    ]
+  },
+  "Film-vov.ru|SD": {
+    "id": "Film-vov.ru|SD",
+    "name": "ANTENNA Великая Отечественная",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/vov/index.m3u8"
+    ]
+  },
+  "Film-sovetskoe.ru|SD": {
+    "id": "Film-sovetskoe.ru|SD",
+    "name": "ANTENNA Советское",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/sovetskoe/index.m3u8"
+    ]
+  },
+  "Film-sovetskie-komedii.ru|SD": {
+    "id": "Film-sovetskie-komedii.ru|SD",
+    "name": "ANTENNA Советские комедии",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/sovetskie-komedii/index.m3u8"
+    ]
+  },
+  "Film-sovetskie-detektivy.ru|SD": {
+    "id": "Film-sovetskie-detektivy.ru|SD",
+    "name": "ANTENNA Советские детективы",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8"
+    ]
+  },
+  "Film-tureckoe.ru|SD": {
+    "id": "Film-tureckoe.ru|SD",
+    "name": "ANTENNA Турецкое",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/tureckoe/index.m3u8"
+    ]
+  },
+  "Film-indiyskoe.ru|SD": {
+    "id": "Film-indiyskoe.ru|SD",
+    "name": "ANTENNA Индийское",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/indiyskoe/index.m3u8"
+    ]
+  },
+  "Film-aziatskie-uzhasy.ru|SD": {
+    "id": "Film-aziatskie-uzhasy.ru|SD",
+    "name": "ANTENNA Азиатские ужасы",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8"
+    ]
+  },
+  "Film-aziatskie-boeviki.ru|SD": {
+    "id": "Film-aziatskie-boeviki.ru|SD",
+    "name": "ANTENNA Азиатские боевики",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8"
+    ]
+  },
+  "Film-vostochnaya-evropa.ru|SD": {
+    "id": "Film-vostochnaya-evropa.ru|SD",
+    "name": "ANTENNA Восточная Европа",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8"
+    ]
+  },
+  "Film-yaponskoe.ru|SD": {
+    "id": "Film-yaponskoe.ru|SD",
+    "name": "ANTENNA Японское",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/yaponskoe/index.m3u8"
+    ]
+  },
+  "Film-kanada-avstraliya.ru|SD": {
+    "id": "Film-kanada-avstraliya.ru|SD",
+    "name": "ANTENNA Канада и Австралия",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kanada-avstraliya/index.m3u8"
+    ]
+  },
+  "Film-supergeroi.ru|SD": {
+    "id": "Film-supergeroi.ru|SD",
+    "name": "ANTENNA Супергерои",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/supergeroi/index.m3u8"
+    ]
+  },
+  "Film-tyurma.ru|SD": {
+    "id": "Film-tyurma.ru|SD",
+    "name": "ANTENNA Тюрьма и побег",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/tyurma/index.m3u8"
+    ]
+  },
+  "Film-vyzhivanie.ru|SD": {
+    "id": "Film-vyzhivanie.ru|SD",
+    "name": "ANTENNA Выживание",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/vyzhivanie/index.m3u8"
+    ]
+  },
+  "Film-zhenskoe.ru|SD": {
+    "id": "Film-zhenskoe.ru|SD",
+    "name": "ANTENNA Женское",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/zhenskoe/index.m3u8"
+    ]
+  },
+  "Film-boeviki.ru|SD": {
+    "id": "Film-boeviki.ru|SD",
+    "name": "ANTENNA Боевики",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/boeviki/index.m3u8"
+    ]
+  },
+  "Film-melodramy.ru|SD": {
+    "id": "Film-melodramy.ru|SD",
+    "name": "ANTENNA Мелодрамы",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/melodramy/index.m3u8"
+    ]
+  },
+  "Film-myuzikly.ru|SD": {
+    "id": "Film-myuzikly.ru|SD",
+    "name": "ANTENNA Мюзиклы",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/myuzikly/index.m3u8"
+    ]
+  },
+  "Film-krimkom.ru|SD": {
+    "id": "Film-krimkom.ru|SD",
+    "name": "ANTENNA Криминальные комедии",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/krimkom/index.m3u8"
+    ]
+  },
+  "Film-mistika.ru|SD": {
+    "id": "Film-mistika.ru|SD",
+    "name": "ANTENNA Мистика",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/mistika/index.m3u8"
+    ]
+  },
+  "Film-realnye-sobytiya.ru|SD": {
+    "id": "Film-realnye-sobytiya.ru|SD",
+    "name": "ANTENNA По реальным событиям",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/realnye-sobytiya/index.m3u8"
+    ]
+  },
+  "Film-kosmos.ru|SD": {
+    "id": "Film-kosmos.ru|SD",
+    "name": "ANTENNA Космос и будущее",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kosmos/index.m3u8"
+    ]
+  },
+  "Film-top-rating.ru|SD": {
+    "id": "Film-top-rating.ru|SD",
+    "name": "ANTENNA Высокий рейтинг",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/top-rating/index.m3u8"
+    ]
+  },
+  "Film-psy-trillery.ru|SD": {
+    "id": "Film-psy-trillery.ru|SD",
+    "name": "ANTENNA Психологические триллеры",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/psy-trillery/index.m3u8"
+    ]
+  },
+  "Film-pro-zhivotnyh.ru|SD": {
+    "id": "Film-pro-zhivotnyh.ru|SD",
+    "name": "ANTENNA Про животных",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8"
+    ]
+  },
+  "Film-ekranizacii.ru|SD": {
+    "id": "Film-ekranizacii.ru|SD",
+    "name": "ANTENNA Экранизации",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/ekranizacii/index.m3u8"
+    ]
+  },
+  "Film-kadr-boevik.ru|SD": {
+    "id": "Film-kadr-boevik.ru|SD",
+    "name": "КАДР Боевик",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-boevik/index.m3u8"
+    ]
+  },
+  "Film-kadr-detektiv.ru|SD": {
+    "id": "Film-kadr-detektiv.ru|SD",
+    "name": "КАДР Детектив",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-detektiv/index.m3u8"
+    ]
+  },
+  "Film-kadr-hity.ru|SD": {
+    "id": "Film-kadr-hity.ru|SD",
+    "name": "КАДР Хиты",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-hity/index.m3u8"
+    ]
+  },
+  "Film-kadr-malyshi.ru|SD": {
+    "id": "Film-kadr-malyshi.ru|SD",
+    "name": "КАДР Малыши",
+    "country": "RU",
+    "genre": "kids",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-malyshi/index.m3u8"
+    ]
+  },
+  "Film-kadr-mir.ru|SD": {
+    "id": "Film-kadr-mir.ru|SD",
+    "name": "КАДР Мир",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-mir/index.m3u8"
+    ]
+  },
+  "Film-kadr-mult.ru|SD": {
+    "id": "Film-kadr-mult.ru|SD",
+    "name": "КАДР Мульт",
+    "country": "RU",
+    "genre": "kids",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-mult/index.m3u8"
+    ]
+  },
+  "Film-kadr-nauka.ru|SD": {
+    "id": "Film-kadr-nauka.ru|SD",
+    "name": "КАДР Наука",
+    "country": "RU",
+    "genre": "documentary",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-nauka/index.m3u8"
+    ]
+  },
+  "Film-kadr-novinki.ru|SD": {
+    "id": "Film-kadr-novinki.ru|SD",
+    "name": "КАДР Новинки",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-novinki/index.m3u8"
+    ]
+  },
+  "Film-kadr-rodnoe.ru|SD": {
+    "id": "Film-kadr-rodnoe.ru|SD",
+    "name": "КАДР Родное",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-rodnoe/index.m3u8"
+    ]
+  },
+  "Film-kadr-sovetskoe.ru|SD": {
+    "id": "Film-kadr-sovetskoe.ru|SD",
+    "name": "КАДР Советское",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-sovetskoe/index.m3u8"
+    ]
+  },
+  "Film-kadr-triller.ru|SD": {
+    "id": "Film-kadr-triller.ru|SD",
+    "name": "КАДР Триллер",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-triller/index.m3u8"
+    ]
+  },
+  "Film-kadr-uzhasy.ru|SD": {
+    "id": "Film-kadr-uzhasy.ru|SD",
+    "name": "КАДР Ужасы",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-uzhasy/index.m3u8"
+    ]
+  },
+  "Film-kadr-voennoe.ru|SD": {
+    "id": "Film-kadr-voennoe.ru|SD",
+    "name": "КАДР Военное",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-voennoe/index.m3u8"
+    ]
+  },
+  "Film-kadr-kino.ru|SD": {
+    "id": "Film-kadr-kino.ru|SD",
+    "name": "КАДР Кино",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-kino/index.m3u8"
+    ]
+  },
+  "Film-kadr-komediya.ru|SD": {
+    "id": "Film-kadr-komediya.ru|SD",
+    "name": "КАДР Комедия",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-komediya/index.m3u8"
+    ]
+  },
+  "Film-kadr-melodrama.ru|SD": {
+    "id": "Film-kadr-melodrama.ru|SD",
+    "name": "КАДР Мелодрама",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-melodrama/index.m3u8"
+    ]
+  },
+  "Film-kadr-fantastika.ru|SD": {
+    "id": "Film-kadr-fantastika.ru|SD",
+    "name": "КАДР Фантастика",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-fantastika/index.m3u8"
+    ]
+  },
+  "Film-kadr-priklyucheniya.ru|SD": {
+    "id": "Film-kadr-priklyucheniya.ru|SD",
+    "name": "КАДР Приключения",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8"
+    ]
+  },
+  "Film-kadr-arthaus.ru|SD": {
+    "id": "Film-kadr-arthaus.ru|SD",
+    "name": "КАДР Артхаус",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-arthaus/index.m3u8"
+    ]
+  },
+  "Film-kadr-kult.ru|SD": {
+    "id": "Film-kadr-kult.ru|SD",
+    "name": "КАДР Культ",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-kult/index.m3u8"
+    ]
+  },
+  "Film-kadr-anime.ru|SD": {
+    "id": "Film-kadr-anime.ru|SD",
+    "name": "КАДР Аниме",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-anime/index.m3u8"
+    ]
+  },
+  "Film-kadr-bollivud.ru|SD": {
+    "id": "Film-kadr-bollivud.ru|SD",
+    "name": "КАДР Болливуд",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-bollivud/index.m3u8"
+    ]
+  },
+  "Film-kadr-turciya.ru|SD": {
+    "id": "Film-kadr-turciya.ru|SD",
+    "name": "КАДР Турция",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-turciya/index.m3u8"
+    ]
+  },
+  "Film-kadr-semya.ru|SD": {
+    "id": "Film-kadr-semya.ru|SD",
+    "name": "КАДР Семья",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-semya/index.m3u8"
+    ]
+  },
+  "Film-kadr-dok.ru|SD": {
+    "id": "Film-kadr-dok.ru|SD",
+    "name": "КАДР Док",
+    "country": "RU",
+    "genre": "documentary",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-dok/index.m3u8"
+    ]
+  },
+  "Film-kadr-istoriya.ru|SD": {
+    "id": "Film-kadr-istoriya.ru|SD",
+    "name": "КАДР История",
+    "country": "RU",
+    "genre": "documentary",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-istoriya/index.m3u8"
+    ]
+  },
+  "Film-kadr-priroda.ru|SD": {
+    "id": "Film-kadr-priroda.ru|SD",
+    "name": "КАДР Природа",
+    "country": "RU",
+    "genre": "documentary",
+    "urls": [
+      "https://live.antenna-tv.com/kadr-priroda/index.m3u8"
+    ]
+  },
+  "Pobeda.ru|SD": {
+    "id": "Pobeda.ru|SD",
+    "name": "Победа",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://streaming.thestream.cyou/live/43.m3u8"
+    ]
+  },
+  "Domkino.ru|SD": {
+    "id": "Domkino.ru|SD",
+    "name": "Дом кино",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://streaming.thestream.cyou/live/44.m3u8"
+    ]
+  },
+  "TV1000.ru|SD": {
+    "id": "TV1000.ru|SD",
+    "name": "Viju TV1000",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8"
+    ]
+  },
+  "TV1000RusskoeKino.ru|SD": {
+    "id": "TV1000RusskoeKino.ru|SD",
+    "name": "Viju TV1000 Русское",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8"
+    ]
+  },
+  "TV1000Action.ru|SD": {
+    "id": "TV1000Action.ru|SD",
+    "name": "Viju TV1000 Action",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8"
+    ]
+  },
+  "KinoMenu.ru|SD": {
+    "id": "KinoMenu.ru|SD",
+    "name": "КиноМеню",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8"
+    ]
+  },
+  "KinoSezon.ru|SD": {
+    "id": "KinoSezon.ru|SD",
+    "name": "КиноСезон",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://stitch.teletarget.ru/vintera/movieseason/index.m3u8"
+    ]
+  },
+  "KlassikaKino.ru|SD": {
+    "id": "KlassikaKino.ru|SD",
+    "name": "Классика Кино",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://serv25.vintera.tv/dai/k_kino_dai_scte-35/playlist.m3u8",
+      "https://stitch.teletarget.ru/vintera/movieclassic/index.m3u8"
+    ]
+  },
+  "Detskoekino.ru|SD": {
+    "id": "Detskoekino.ru|SD",
+    "name": "Детское кино",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://kino-1.catcast.tv/content/40427/index.m3u8"
+    ]
+  },
+  "KinoTV.ru|SD": {
+    "id": "KinoTV.ru|SD",
+    "name": "КиноТВ",
+    "country": "RU",
+    "genre": "movies",
+    "urls": [
+      "https://vod.tuva.ru/kinotv/index.m3u8"
+    ]
   }
 }
